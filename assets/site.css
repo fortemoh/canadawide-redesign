@@ -714,3 +714,17 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 /* intro subline ("A world of produce, expertly handled") stays on one line */
 .intro h2 .alt{max-width:none;white-space:nowrap}
 
+/* nav: Canadawide logo centred, two links on each side, Frescadel logo button on the right */
+.nav-pill{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);width:min(100% - 32px,1200px);gap:0;padding:0 10px}
+.nav-side{display:flex;align-items:center;gap:6px;min-width:0}
+.nav-l{justify-content:flex-end}
+.nav-l .lang{margin-right:auto}
+.nav-r .nav-right{margin-left:auto}
+.nav-pill > .logo{margin:0 18px}
+.fres-btn{height:44px;padding:0 16px;border-radius:14px;background:var(--cream);display:grid;place-items:center;transition:transform .2s,box-shadow .2s}
+.fres-btn img{height:26px;width:auto;display:block}
+.fres-btn:hover{transform:translateY(-1px)}
+.fres-btn[aria-current="page"]{box-shadow:0 0 0 2px var(--banana)}
+@media (max-width:1140px){.nav-links,.nav .lang{display:none}.burger{display:grid}}
+@media (max-width:760px){.nav .btn-red{display:none}}
+@media (max-width:600px){.fres-btn{display:none}.nav-pill > .logo{margin:0 8px}}

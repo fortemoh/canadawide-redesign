@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=484eb275">
+<link rel="stylesheet" href="assets/site.css?v=2b514537">
 </head>
 <body data-page="contact">
 
@@ -36,21 +36,27 @@
 
 <header class="nav" id="nav">
   <div class="nav-pill">
+    <div class="nav-side nav-l">
+      <a class="lang" href="#" aria-label="Français">FR</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html" data-page="about">About</a>
+        <a href="products.html" data-page="products">Produce guide</a>
+      </nav>
+    </div>
     <a class="logo" href="index.html" aria-label="Canadawide home">
       <img class="l-dark" src="assets/logo-dark.png" alt="Fruits Canadawide">
       <img class="l-light" src="assets/logo.png" alt="Fruits Canadawide">
     </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="about.html" data-page="about">About</a>
-      <a href="products.html" data-page="products">Produce guide</a>
-      <a href="frescadel.html" data-page="frescadel">Frescadel</a>
-      <a href="food-safety.html" data-page="food-safety">Food safety</a>
-      <a href="contact.html#team" data-page="team">Our team</a>
-    </nav>
-    <div class="nav-right">
-      <a class="lang" href="#" aria-label="Français">FR</a>
-      <a class="btn btn-red" href="contact.html" data-page="contact" aria-current="page">Contact us</a>
-      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-side nav-r">
+      <nav class="nav-links" aria-label="Primary, continued">
+        <a href="food-safety.html" data-page="food-safety">Food safety</a>
+        <a href="contact.html#team" data-page="team">Our team</a>
+      </nav>
+      <div class="nav-right">
+        <a class="fres-btn" href="frescadel.html" data-page="frescadel"><img src="assets/frescadel/logo-frescadel.svg" alt="Frescadel"></a>
+        <a class="btn btn-red" href="contact.html" data-page="contact" aria-current="page">Contact us</a>
+        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+      </div>
     </div>
   </div>
 </header>
