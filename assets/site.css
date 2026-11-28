@@ -666,11 +666,11 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 .fr-contact{grid-template-columns:1fr 1fr !important;margin-top:24px}
 @media (max-width:600px){.fr-contact{grid-template-columns:1fr !important}}
 
-/* expertise switcher: mirrored ranges layout with a big number or a photo per step */
-@media (min-width:901px){.cats-grid.flip .cat-media{order:2}}
+/* expertise switcher: ranges-style layout with a big number or a photo per step */
 .cat-panel{color:var(--ink)}
 .cat-panel .big{font-family:var(--display);font-weight:800;letter-spacing:-.04em;font-size:clamp(96px,11vw,170px);line-height:.85;text-align:center;color:inherit}
 .cat-panel .big small{display:block;font-family:var(--ui);font-weight:800;font-size:clamp(13px,1.2vw,17px);letter-spacing:.06em;text-transform:uppercase;margin-top:16px}
-.flip .cat-desc{min-height:170px}
+.steps-switch .cat-desc{min-height:170px}
+.steps-switch .cat-list{margin-top:0}
 .cat-desc .facts{display:flex;flex-wrap:wrap;gap:8px}
 .cat-desc .facts span{font-weight:800;font-size:13px;padding:7px 12px;border-radius:10px;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line)}
