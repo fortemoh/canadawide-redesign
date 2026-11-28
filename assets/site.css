@@ -688,3 +688,26 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 .person .avatar.ph{width:58px;height:58px;margin:3px}
 .leader .avatar.ph{width:68px;height:68px;margin:3px}
 
+/* larger team photos: the photo sits across the top of each card */
+.people{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.person{flex-direction:column;align-items:stretch;gap:12px;padding:12px 12px 16px}
+.person .avatar.ph{width:100%;height:auto;aspect-ratio:1;margin:0;border-radius:12px;box-shadow:none;background:var(--cm)}
+.person .who{padding:0 4px}
+.leader{flex-direction:column;align-items:stretch;gap:14px;padding:14px 14px 20px}
+.leader .avatar.ph{width:100%;height:auto;aspect-ratio:4/3;margin:0;border-radius:14px;box-shadow:none}
+.leader .avatar.ph img{object-position:50% 22%}
+.leader > div{padding:0 6px}
+.leader > div > span{display:block;line-height:1.35;margin-top:5px}
+@media (max-width:600px){
+  .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .person{padding:8px 8px 12px;gap:10px}
+  .person .who{padding:0 2px}
+  .person .links a{padding:6px 8px}
+  .leaders{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .leader{padding:8px 8px 14px;gap:10px}
+  .leader .avatar.ph{aspect-ratio:1}
+  .leader > div{padding:0 2px}
+  .leader b{font-size:15px}
+  .leader span{font-size:13px}
+}
+

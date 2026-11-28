@@ -83,7 +83,7 @@ const TEAM = [
     count.textContent = `${list.length} ${list.length === 1 ? 'person' : 'people'}`;
     grid.innerHTML = list.length ? list.map(p => `
       <article class="person">
-        <span class="avatar ph" style="--cm:${DEPTS[p.dept].c}"><img src="assets/team/${p.user}.webp" alt="" loading="lazy" width="160" height="160"></span>
+        <span class="avatar ph" style="--cm:${DEPTS[p.dept].c}"><img src="assets/team/${p.user}.webp" alt="" loading="lazy" width="480" height="480"></span>
         <div class="who"><b>${esc(p.name)}</b>${repeatsDept(p) ? '' : `<span class="role">${esc(p.role)}</span>`}
           <span class="tag-cm dept" style="--cm:${DEPTS[p.dept].c}">${DEPTS[p.dept].label}</span>
           <div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>
