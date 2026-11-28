@@ -662,7 +662,3 @@ h2{font-size:clamp(30px,3.6vw,50px)}
   .subnav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
   .subnav a{flex:none}
 }
-
-/* top bar: just the C mark from the logo */
-.logo img.c-mark{height:54px;width:auto;display:block;margin:-5px 0}
-@media (max-width:600px){.logo img.c-mark{height:48px}}
