@@ -18,7 +18,7 @@
 [data-theme="light"]{
   --bg:#fff7e3; --bg-2:#fbeecb; --surface:#ffffff; --surface-2:#fff2d2;
   --text:#10291f; --muted:#3f5a4d; --faint:rgba(16,41,31,.16); --line:rgba(16,41,31,.12);
-  --head:#10291f; --accent:var(--teal); --pop:var(--ink); --on-pop:var(--cream); --nav:rgba(255,255,255,.9); --nav-text:#10291f;
+  --head:#10291f; --accent:#111; --pop:#111; --on-pop:#fff; --nav:rgba(255,255,255,.9); --nav-text:#10291f;
   --logo-light:block; --logo-dark:none; color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -128,13 +128,13 @@ p{margin:0;text-wrap:pretty}
 .reveal-title{position:absolute;top:12vh;left:0;right:0;text-align:center;opacity:var(--ro,1);transform:translateY(calc((1 - var(--ro,1)) * -40px));z-index:2}
 .reveal-title h2{font-size:clamp(30px,3.8vw,52px)}
 .reveal-chip{position:absolute;left:max(24px,4vw);bottom:32px;display:flex;align-items:center;gap:14px;max-width:360px;padding:12px 12px 12px 18px;border-radius:20px;background:var(--cream);color:var(--ink);font-size:14px;font-weight:600;line-height:1.35;opacity:var(--co,0);transform:translateY(calc((1 - var(--co,0)) * 20px));box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
-.reveal-chip b{font-family:var(--display);font-weight:800;font-size:30px;color:var(--ink);line-height:1}
+.reveal-chip b{font-family:var(--display);font-weight:800;font-size:30px;color:#111;line-height:1}
 
 /* ---------- MARQUEE ---------- */
-.marquee{overflow:hidden;background:var(--banana);color:var(--ink);transform:rotate(-.6deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);position:relative;z-index:2}
+.marquee{overflow:hidden;background:var(--banana);color:#111;transform:rotate(-.6deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);position:relative;z-index:2}
 .marquee-track{display:inline-flex;white-space:nowrap;animation:mq 30s linear infinite;padding:18px 0}
 .marquee span{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.2vw,30px);text-transform:uppercase;padding:0 26px;display:inline-flex;align-items:center;gap:52px}
-.marquee span::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--ink)}
+.marquee span::after{content:"";width:18px;height:18px;border-radius:50%;background:#111}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- STACKED CARDS ---------- */
@@ -380,7 +380,7 @@ main{overflow-x:clip}
 .celeb h3{font-size:17px;line-height:1.1}
 .celeb .dates{font-weight:700;font-size:13px;color:var(--muted)}
 .celeb p{font-size:14px;color:var(--muted);line-height:1.45}
-.celeb .soon{position:absolute;top:-9px;right:14px;font-weight:800;font-size:11px;padding:4px 9px;border-radius:8px;background:var(--ink);color:var(--cream)}
+.celeb .soon{position:absolute;top:-9px;right:14px;font-weight:800;font-size:11px;padding:4px 9px;border-radius:8px;background:var(--pop);color:var(--on-pop)}
 
 /* produce guide grid */
 .guide{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
@@ -615,7 +615,7 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 .mobile-menu a{font-size:26px}
 .cat-list button{font-size:clamp(28px,3.2vw,44px);line-height:1.1}
 .marquee span{font-size:clamp(22px,2.4vw,32px)}
-.hero h1.hero-serif{font-family:var(--display);font-weight:700;letter-spacing:-.025em}
+.hero h1.hero-serif{font-family:var(--display);font-weight:700;letter-spacing:-.025em;font-size:clamp(15px,4.8vw,24px)}
 .serif{letter-spacing:0}
 
 /* =====================================================================
