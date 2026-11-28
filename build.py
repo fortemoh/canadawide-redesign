@@ -75,7 +75,9 @@ def build():
             print("skip", fname, "(no src/pages/" + body + ")")
             continue
         page_nav = nav.replace(f'data-page="{key}"', f'data-page="{key}" aria-current="page"')
-        content = (SRC / "pages" / body).read_text().replace("<!--#include cta-->", cta)
+        # on the contact page itself, the closing banner points to the account form instead of "Contact us"
+        page_cta = cta.replace('href="contact.html">Contact us', 'href="#account">Become a customer') if key == "contact" else cta
+        content = (SRC / "pages" / body).read_text().replace("<!--#include cta-->", page_cta)
         tags = "".join(f'<script src="{versioned(s)}"></script>\n' for s in scripts + ["assets/site.js"])
         html = (head.format(title=title, desc=desc, key=key) + "\n" + sprite + "\n" + page_nav + "\n" + content
                 + "\n" + footer + "\n" + tags + '</body>\n</html>\n')
