@@ -1,62 +1,92 @@
 <main id="top">
 
-<section class="phero">
-  <div class="phero-frame" style="--c:var(--sky)">
-    <div class="deco blobby" style="width:clamp(160px,18vw,270px);aspect-ratio:1;left:4%;top:24%" data-par="-30"><img src="assets/hero-poster.jpg" alt=""></div>
-    <div class="deco blobby" style="width:clamp(130px,14vw,210px);aspect-ratio:1;right:5%;bottom:14%" data-par="40"><img src="assets/truck.jpg" alt=""></div>
-    <div class="crumb rise"><a href="index.html">Home</a> / <span>About us</span></div>
-    <h1 class="rise r1">More than<br>a company,<br><span class="hl banana">a family</span></h1>
-    <p class="lede rise r2">Founded in 1983 by the Pitsikoulis family, Canadawide is one of Canada's leading wholesalers, importers, distributors and packers of fresh conventional and organic fruits and vegetables.</p>
+<section class="ph-head">
+  <div class="wrap split wide-l">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>About us</span></nav>
+      <span class="over rise">About us</span>
+      <h1 class="rise r1">Family-owned since 1983</h1>
+      <p class="lead rise r2">Founded by the Pitsikoulis family, Canadawide is one of Canada's leading wholesalers, importers, distributors and packers of fresh conventional and organic fruits and vegetables. Many of our team members have been with us for decades.</p>
+      <div class="toc rise r2"><a href="#story">Our story</a><a href="#facilities">Facilities</a><a href="#values">Mission & values</a><a href="#leadership">Leadership</a><a href="#community">Community</a></div>
+    </div>
+    <div class="photo rise r1"><img src="assets/hero-poster.jpg" alt="The Canadawide building in Montréal"><span class="sticker"><span>40+<small>years</small></span></span></div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="story">
   <div class="wrap">
-    <div class="center-head">
-      <span class="label rv">Our story</span>
-      <h2 class="rv d1" style="margin-top:20px">40+ years of<br><span class="hl">fresh</span></h2>
+    <div class="sh">
+      <div><span class="over">Our story</span><h2>Built on lasting partnerships</h2></div>
+      <div class="side"><p class="lead">Transparency and reliability have shaped our reputation on a national scale. As business advisors, we adapt to our customers' needs, down to custom packaging styles and designs.</p></div>
     </div>
     <div class="timeline">
-      <div class="tl rv" style="--c:var(--banana)"><span class="yr">1983</span><h3>The beginning</h3><p>The Pitsikoulis family founds Canadawide in Montréal, built on lasting partnerships, transparency and reliability.</p></div>
-      <div class="tl rv d1" style="--c:var(--dragon)"><span class="yr">2022</span><h3>A second warehouse</h3><p>We open 4747 Côte-Vertu Boulevard, quadruple our Frescadel packing space and reach 14,000 pallet positions.</p></div>
-      <div class="tl rv d2" style="--c:var(--lime)"><span class="yr">Today</span><h3>Coast to coast</h3><p>320,000 ft², 57 docks and 22 ripening rooms, delivering to Quebec, Ontario, the Maritimes and the West.</p></div>
+      <div class="tl rv"><span class="yr">1983</span><h3>The beginning</h3><p>The Pitsikoulis family founds Canadawide in Montréal.</p></div>
+      <div class="tl rv d1"><span class="yr">2022</span><h3>A second warehouse</h3><p>We open 4747 Côte-Vertu Boulevard and quadruple the space for Frescadel packing and co-packing.</p></div>
+      <div class="tl rv d2"><span class="yr">Today</span><h3>Coast to coast</h3><p>Delivering to Quebec, Ontario, the Maritimes and Western Canada from two Montréal warehouses.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section" style="background:var(--bg-2)">
+<section class="section alt" id="facilities">
   <div class="wrap">
-    <div class="values">
-      <article class="value rv"><span class="k">Our mission</span><h3>Quality & value</h3><p>To offer the highest quality and best value in fresh fruits and vegetables, with the highest standards of food safety and sustainability, product diversity, reliable delivery and attentive service.</p></article>
-      <article class="value rv d1"><span class="k">Our values</span><h3>Honesty & family</h3><p>We are committed to honesty, integrity and family spirit. We're passionate about our industry and want to contribute to a healthy society.</p></article>
-      <article class="value rv d2"><span class="k">Our vision</span><h3>Fresh futures</h3><p>A future where freshness, health and sustainability are at the heart of every bite, built on partnerships based on trust.</p></article>
+    <div class="sh">
+      <div><span class="over">Our facilities</span><h2>Two warehouses, one cold chain</h2></div>
+      <div class="side"><p class="lead">State-of-the-art facilities that meet the strictest food safety standards, with products held between –2 and +15 °C.</p></div>
+    </div>
+    <div class="stats" style="margin-bottom:20px">
+      <div class="stat rv"><span class="num">320,000</span><span>square feet of storage</span></div>
+      <div class="stat rv d1"><span class="num">14,000</span><span>pallet positions</span></div>
+      <div class="stat rv d2"><span class="num">36</span><span>refrigerated rooms</span></div>
+      <div class="stat rv d3"><span class="num">57</span><span>shipping docks</span></div>
+    </div>
+    <div class="stats">
+      <div class="stat rv"><span class="num">22</span><span>banana ripening rooms</span></div>
+      <div class="stat rv d1"><span class="num">7</span><span>refrigerated rooms in the sales room</span></div>
+      <div class="stat rv d2"><span class="num">Unlimited</span><span>cross-docking capacity</span></div>
+      <div class="stat rv d3"><span class="num">Indoor</span><span>parking to load your orders</span></div>
+    </div>
+    <div class="grid g2" style="margin-top:40px">
+      <div class="panel rv"><h3>1370 De Beauharnois West</h3><p class="addr" style="margin:6px 0 0">Head office, sales room and warehouse</p></div>
+      <div class="panel rv d1"><h3>4747 Côte-Vertu Boulevard</h3><p class="addr" style="margin:6px 0 0">Warehouse, Frescadel packing and ripening rooms · opened 2022</p></div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="values">
   <div class="wrap">
-    <div class="sec-head">
-      <div><span class="label rv" style="background:var(--dragon)">Leadership</span><h2 class="rv d1" style="margin-top:20px">The family<br><span class="hl">behind it</span></h2></div>
-      <p class="serif rv d2">Many of our team members have been with us for decades, because we're committed to the growth and development of our people.</p>
+    <div class="sh">
+      <div><span class="over">Mission & values</span><h2>What guides us</h2></div>
+    </div>
+    <div class="mvv">
+      <article class="rv"><span class="k">Our mission</span><h3>Quality and value</h3><p>To offer the highest quality and best value in fresh fruits and vegetables, with the highest standards of food safety and sustainability, product diversity, reliable delivery and attentive service.</p></article>
+      <article class="rv d1"><span class="k">Our values</span><h3>Honesty and family spirit</h3><p>We are committed to honesty, integrity and family spirit. We're passionate about our industry and want to contribute to a healthy society.</p></article>
+      <article class="rv d2"><span class="k">Our vision</span><h3>Fresh, healthy, sustainable</h3><p>A future where freshness, health and sustainability are at the heart of every bite, built on partnerships based on trust.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="leadership">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="over">Leadership</span><h2>The family behind Canadawide</h2></div>
+      <div class="side"><p class="lead">We're committed to the growth and development of our people, from the warehouse floor to the boardroom.</p><a class="more" href="contact.html#team">Meet the whole team <svg><use href="#arr"/></svg></a></div>
     </div>
     <div class="leaders">
-      <div class="leader rv"><span class="avatar" style="--cm:var(--banana)">JP</span><div><b>Ioannis (John) Pitsikoulis</b><span>Founder</span></div></div>
-      <div class="leader rv d1"><span class="avatar" style="--cm:var(--lime)">GP</span><div><b>George Pitsikoulis</b><span>President & CEO</span></div></div>
-      <div class="leader rv d2"><span class="avatar" style="--cm:var(--dragon)">MP</span><div><b>Mike Pitsikoulis</b><span>Executive Vice President</span></div></div>
-      <div class="leader rv"><span class="avatar" style="--cm:var(--sky)">NP</span><div><b>Nick Pitsikoulis</b><span>Executive Vice President</span></div></div>
-      <div class="leader rv d1"><span class="avatar" style="--cm:#ffb347">CS</span><div><b>Chris Sarantis</b><span>Senior VP, Business Development</span></div></div>
-      <div class="leader rv d2"><span class="avatar" style="--cm:#c6b7f2">NT</span><div><b>Nunzio Trocchia, CA</b><span>Chief Financial Officer</span></div></div>
+      <div class="leader rv"><span class="avatar" style="--cm:#d81f35">JP</span><div><b>Ioannis (John) Pitsikoulis</b><span>Founder</span></div></div>
+      <div class="leader rv d1"><span class="avatar" style="--cm:#00806f">GP</span><div><b>George Pitsikoulis</b><span>President & CEO</span></div></div>
+      <div class="leader rv d2"><span class="avatar" style="--cm:#00806f">MP</span><div><b>Mike Pitsikoulis</b><span>Executive Vice President</span></div></div>
+      <div class="leader rv"><span class="avatar" style="--cm:#00806f">NP</span><div><b>Nick Pitsikoulis</b><span>Executive Vice President</span></div></div>
+      <div class="leader rv d1"><span class="avatar" style="--cm:#15201c">CS</span><div><b>Chris Sarantis</b><span>Senior VP, Business Development</span></div></div>
+      <div class="leader rv d2"><span class="avatar" style="--cm:#15201c">NT</span><div><b>Nunzio Trocchia, CA</b><span>Chief Financial Officer</span></div></div>
     </div>
-    <p class="rv" style="margin-top:26px;text-align:center"><a class="link" href="contact.html#team">Meet the whole team <i><svg><use href="#arr"/></svg></i></a></p>
   </div>
 </section>
 
-<section class="section" style="background:var(--bg-2)">
+<section class="section" id="community">
   <div class="wrap">
-    <div class="center-head">
-      <span class="label rv" style="background:var(--lime)">Giving back</span>
-      <h2 class="rv d1" style="margin-top:20px">Proud to support<br><span class="hl banana">causes we care about</span></h2>
+    <div class="sh">
+      <div><span class="over">Community</span><h2>Causes we're proud to support</h2></div>
+      <div class="side"><p class="lead">From food banks to children's hospitals, we give back to the communities that welcome our products every day.</p></div>
     </div>
     <div class="logowall rv">
       <div class="logo-tile"><img src="assets/causes/c17.png" alt="Food Banks of Quebec" loading="lazy"></div>
@@ -69,7 +99,7 @@
       <div class="logo-tile"><img class="jpg" src="assets/causes/c08.png" alt="Nez pour vivre" loading="lazy"></div>
       <div class="logo-tile"><img src="assets/causes/c09.png" alt="SickKids Foundation" loading="lazy"></div>
       <div class="logo-tile"><img src="assets/causes/c10.png" alt="Cedars Cancer Foundation" loading="lazy"></div>
-      <div class="logo-tile"><img class="jpg" src="assets/causes/c11.jpg" alt="Hellenic Ladies Benevolent Society" loading="lazy"></div>
+      <div class="logo-tile"><img class="jpg" style="filter:grayscale(1) contrast(5) brightness(.55)" src="assets/causes/c11.jpg" alt="Hellenic Ladies Benevolent Society" loading="lazy"></div>
       <div class="logo-tile"><img src="assets/causes/c12.png" alt="MADA Community Center" loading="lazy"></div>
       <div class="logo-tile"><img src="assets/causes/c13.png" alt="Mission Nouvelle Génération" loading="lazy"></div>
       <div class="logo-tile"><img src="assets/causes/c14.png" alt="Breakthrough T1D" loading="lazy"></div>

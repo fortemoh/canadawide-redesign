@@ -7,14 +7,15 @@
 <meta name="description" content="Family-owned wholesaler, importer, distributor and packer of fresh conventional and organic fruits and vegetables in Montréal since 1983.">
 <!-- Design concept preview: keep it out of search results so it never competes with the live site -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#fff7e3">
+<meta name="theme-color" content="#f4f6f5">
 <script>
   document.documentElement.classList.add('js');
   try { const t = localStorage.getItem('cw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body data-page="home">
@@ -34,264 +35,246 @@
   <symbol id="box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></symbol>
 </svg>
 
-<header class="nav" id="nav">
-  <div class="nav-pill">
-    <a class="logo" href="index.html" aria-label="Canadawide home">
-      <img class="l-dark" src="assets/logo-dark.png" alt="Fruits Canadawide">
-      <img class="l-light" src="assets/logo.png" alt="Fruits Canadawide">
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="about.html" data-page="about">About</a>
-      <a href="products.html" data-page="products">Produce guide</a>
-      <a href="frescadel.html" data-page="frescadel">Frescadel</a>
-      <a href="food-safety.html" data-page="food-safety">Food safety</a>
-      <a href="contact.html#team" data-page="team">Our team</a>
-    </nav>
-    <div class="nav-right">
-      <a class="lang" href="#" aria-label="Français">FR</a>
-      <button class="theme" id="themeBtn" aria-label="Switch light / dark mode"><svg class="sun"><use href="#sun"/></svg><svg class="moon"><use href="#moon"/></svg></button>
-      <a class="btn btn-red" href="contact.html" data-page="contact">Contact us</a>
-      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+<header class="site-head" id="head">
+  <div class="util">
+    <div class="wrap">
+      <span class="live js-status"><span class="dot"></span><span>Sales room · <span class="js-status-text">checking hours</span></span></span>
+      <a class="hide-s" href="tel:+15143823232">514 382-3232</a>
+      <a class="hide-s" href="mailto:info@canadawidefruits.com">info@canadawidefruits.com</a>
+      <a class="sp lang" href="#" aria-label="Français">FR</a>
+    </div>
+  </div>
+  <div class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Canadawide home">
+        <img class="l-dark" src="assets/logo-dark.png" alt="Fruits Canadawide">
+        <img class="l-light" src="assets/logo.png" alt="Fruits Canadawide">
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html" data-page="about">About us</a>
+        <a href="products.html" data-page="products">Produce guide</a>
+        <a href="frescadel.html" data-page="frescadel">Packaging</a>
+        <a href="food-safety.html" data-page="food-safety">Food safety</a>
+        <a href="contact.html" data-page="contact">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme" id="themeBtn" aria-label="Switch light / dark mode"><svg class="sun"><use href="#sun"/></svg><svg class="moon"><use href="#moon"/></svg></button>
+        <a class="btn btn-red btn-sm" href="contact.html#account">Open an account</a>
+        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
+      </div>
     </div>
   </div>
 </header>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" data-page="home" aria-current="page">Home</a><a href="about.html" data-page="about">About</a><a href="products.html" data-page="products">Produce guide</a><a href="frescadel.html" data-page="frescadel">Frescadel</a><a href="food-safety.html" data-page="food-safety">Food safety</a><a href="contact.html" data-page="contact">Contact us</a>
+  <a href="index.html" data-page="home" aria-current="page">Home</a>
+  <a href="about.html" data-page="about">About us</a>
+  <a href="products.html" data-page="products">Produce guide</a>
+  <a href="frescadel.html" data-page="frescadel">Packaging</a>
+  <a href="food-safety.html" data-page="food-safety">Food safety</a>
+  <a href="contact.html" data-page="contact">Contact</a>
+  <a class="btn btn-red" href="contact.html#account">Open an account</a>
 </div>
 
 <main id="top">
 
 <!-- HERO -->
-<section class="hero">
-  <div class="hero-frame" id="heroFrame">
-    <img class="poster" src="assets/hero-poster.jpg" alt="">
-    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-label="Aerial footage of the Canadawide warehouses, trucks and docks in Montréal">
-      <source src="assets/hero.mp4" type="video/mp4">
-      <source src="https://vid.cdn-website.com/e904d69f/videos/fBhA15ZZQ1meyw7aDUfg_Version+site+web-v.mp4" type="video/mp4">
-    </video>
-    <div class="hero-content">
-      <h1 class="rise">A world of produce,<br><span class="hl">expertly handled</span></h1>
-      <p class="sub rise r1">Montréal's family-owned wholesaler, importer and distributor of fresh fruits and vegetables since 1983.</p>
-      <div class="hero-ctas rise r2">
-        <a class="btn btn-cream" href="products.html">Discover our products <span class="ar"><svg><use href="#arr"/></svg></span></a>
-        <a class="btn btn-ghost" href="contact.html#account">Become a customer</a>
-      </div>
-    </div>
-    <button class="vid-toggle" id="vidToggle" aria-label="Pause video"><svg class="pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l12-7z"/></svg></button>
-    <span class="scroll-cue">Scroll</span>
-  </div>
-</section>
-
-<!-- INTRO -->
-<section class="section intro" id="about">
-  <div class="wrap intro-art">
-    <div class="float fl-1" data-par="-40"><img src="assets/blueberry.png" alt=""></div>
-    <div class="float fl-2" data-par="60"><img src="assets/tomato.png" alt=""></div>
-    <div class="float fl-3" data-par="-30"><img src="assets/bittermelon.png" alt=""></div>
-    <h2 class="rv">We are <span class="hl red">Canadawide.</span><span class="alt">The freshest link between growers and your shelves.</span></h2>
-    <p class="serif rv d1">For over 40 years, the Pitsikoulis family has brought the world's fruits and vegetables to Canadian grocers, retailers and processors, with service you can set your watch by.</p>
-    <div class="stickers rv d2">
-      <div class="sticker"><b>1983</b>Family-owned</div>
-      <div class="sticker"><b>30+</b>Countries of origin</div>
-      <div class="sticker"><b>2,500</b>SKUs every day</div>
-      <div class="sticker"><b>3 AM</b>Sales room opens</div>
+<section class="hero" id="hero">
+  <img class="poster" src="assets/hero-poster.jpg" alt="">
+  <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-label="Aerial footage of the Canadawide warehouses, trucks and docks in Montréal">
+    <source src="assets/hero.mp4" type="video/mp4">
+    <source src="https://vid.cdn-website.com/e904d69f/videos/fBhA15ZZQ1meyw7aDUfg_Version+site+web-v.mp4" type="video/mp4">
+  </video>
+  <span class="sticker rise" aria-hidden="true"><span>1983<small>Montréal</small></span></span>
+  <div class="wrap">
+    <span class="over rise">Wholesale · Import · Distribution</span>
+    <h1 class="rise r1"><b>A world of produce, expertly handled.</b> <span>Montréal's family-owned wholesaler, importer and distributor of fresh fruits and vegetables since 1983.</span></h1>
+    <div class="hero-ctas rise r2">
+      <a class="btn btn-red" href="contact.html#account">Open an account <svg><use href="#arr"/></svg></a>
+      <a class="btn btn-glass" href="products.html">Explore the produce guide</a>
     </div>
   </div>
+  <button class="vid-toggle" id="vidToggle" aria-label="Pause video"><svg class="pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l12-7z"/></svg></button>
 </section>
 
-<!-- CIRCLE REVEAL -->
-<section class="reveal" id="reveal" aria-label="Inside our warehouse">
-  <div class="reveal-sticky">
-    <div class="reveal-title"><h2>Step inside<br><span class="hl banana">320,000 ft²</span></h2></div>
-    <div class="reveal-media"><img src="assets/warehouse.jpg" alt="Racks of produce pallets in the Canadawide cold storage warehouse" loading="lazy"></div>
-    <div class="reveal-chip"><b>36</b><span>refrigerated rooms, 14,000 pallet positions and 57 shipping docks across our two Montréal warehouses.</span></div>
-  </div>
-</section>
-
-<!-- MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Fresh</span><span>Local</span><span>Imported</span><span>Organic</span><span>Exotic</span><span>Ripened to spec</span>
-    <span>Fresh</span><span>Local</span><span>Imported</span><span>Organic</span><span>Exotic</span><span>Ripened to spec</span>
+<!-- KEY FACTS -->
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><span class="num">2,500<em>+</em></span><span>fresh products every day</span></div>
+    <div class="fact"><span class="num">30<em>+</em></span><span>countries of origin</span></div>
+    <div class="fact"><span class="num">Same day</span><span>delivery in Greater Montréal</span></div>
+    <div class="fact"><span class="num">320,000 ft²</span><span>of refrigerated warehouse</span></div>
   </div>
 </div>
 
-<!-- STACKED CARDS -->
-<section class="section" id="expertise">
+<!-- WHAT WE DO -->
+<section class="section">
   <div class="wrap">
-    <div class="steps-head">
-      <h2 class="rv"><span>Every product counts.</span><span>Every step <span class="hl">too.</span></span></h2>
+    <div class="sh">
+      <div><span class="over">What we do</span><h2>Everything between the grower and your shelf</h2></div>
+      <div class="side"><p class="lead">One supplier for sourcing, storage, packing and delivery, run by a family that has been in the business for over 40 years.</p><a class="more" href="about.html">About Canadawide <svg><use href="#arr"/></svg></a></div>
     </div>
-    <div class="stack">
-      <article class="scard c-banana" style="--i:0;--rot:-1.5deg">
-        <div class="art"><div class="big">30+<small>countries</small></div></div>
-        <div><h3>Sourcing</h3><p>A global network of growers lets us offer the largest selection of fresh produce under one roof. If it isn't in stock, our buyers will find it.</p>
-          <div class="facts"><span>Local & imported</span><span>Conventional & organic</span><span>2,500 SKUs a day</span></div></div>
-      </article>
-      <article class="scard c-red" style="--i:1;--rot:1.2deg">
-        <div class="art"><div class="big">9<small>point inspection</small></div></div>
-        <div><h3>Quality</h3><p>Every arrival gets a nine-point inspection on the dock. Temperature and humidity are checked every 30 minutes, around the clock.</p>
-          <div class="facts"><span>CanadaGAP</span><span>CFIA</span><span>Ecocert organic</span></div></div>
-      </article>
-      <article class="scard c-lime" style="--i:2;--rot:-1deg">
-        <div class="art photo"><img src="assets/warehouse.jpg" alt="" loading="lazy"></div>
-        <div><h3>Storage & ripening</h3><p>Products are stored by affinity across 36 cold rooms held between –2° and +15°C, and our 22 ripening rooms bring bananas to your exact colour.</p>
-          <div class="facts"><span>320,000 ft²</span><span>22 ripening rooms</span><span>Cross-docking</span></div></div>
-      </article>
-      <article class="scard c-sky" style="--i:3;--rot:1.4deg">
-        <div class="art photo"><img src="assets/truck.jpg" alt="" loading="lazy"></div>
-        <div><h3>Delivery</h3><p>Our refrigerated fleet never breaks the cold chain. Greater Montréal orders arrive the same day, often the same morning.</p>
-          <div class="facts"><span>Quebec</span><span>Ontario</span><span>Maritimes</span><span>The West</span></div></div>
-      </article>
+    <div class="grid g4">
+      <a class="card svc rv" href="products.html">
+        <div class="ph"><img src="assets/guide/kumquat.jpg" alt="" loading="lazy"></div>
+        <div class="bd"><span class="k">01</span><h3>Fresh produce supply</h3><p>2,500+ conventional and organic products every day, ordered through your rep or in our sales room.</p><span class="more">Produce guide <svg><use href="#arr"/></svg></span></div>
+      </a>
+      <a class="card svc rv d1" href="contact.html#team">
+        <div class="ph"><img src="assets/guide/mangosteen.jpg" alt="" loading="lazy"></div>
+        <div class="bd"><span class="k">02</span><h3>Import & sourcing</h3><p>A grower network in more than 30 countries. If it isn't in stock, our buyers will find it.</p><span class="more">Talk to a buyer <svg><use href="#arr"/></svg></span></div>
+      </a>
+      <a class="card svc rv d2" href="about.html#facilities">
+        <div class="ph"><img src="assets/warehouse.jpg" alt="" loading="lazy"></div>
+        <div class="bd"><span class="k">03</span><h3>Storage & ripening</h3><p>Refrigerated rooms from –2 to +15 °C, banana ripening rooms and unlimited cross-docking.</p><span class="more">Our facilities <svg><use href="#arr"/></svg></span></div>
+      </a>
+      <a class="card svc rv d3" href="frescadel.html">
+        <div class="ph"><img src="assets/frescadel/group.jpg" alt="" loading="lazy"></div>
+        <div class="bd"><span class="k">04</span><h3>Packaging & private label</h3><p>Our Frescadel division packs produce in eco-responsible formats, under our brands or yours.</p><span class="more">Frescadel <svg><use href="#arr"/></svg></span></div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- CATEGORIES -->
-<section class="section cats" id="products">
-  <div class="wrap cats-grid">
-    <div class="cat-media rv" id="catMedia">
-      <div class="cat-panel on" style="background:var(--dragon)"><img class="cut" src="assets/blueberry.png" alt="Blueberries"><span class="tag">Year-round</span></div>
-      <div class="cat-panel" style="background:var(--lime)"><img class="cut" src="assets/tomato.png" alt="Heirloom tomato"><span class="tag">Field & greenhouse</span></div>
-      <div class="cat-panel" style="background:var(--banana)"><img class="cut" src="assets/bittermelon.png" alt="Bitter melon"><span class="tag">Exotic produce guide</span></div>
-      <div class="cat-panel"><img class="full" src="assets/warehouse.jpg" alt="Produce pallets in cold storage"><span class="tag">22 ripening rooms</span></div>
-      <div class="cat-panel"><img class="full" src="assets/truck.jpg" alt="Frescadel truck"><span class="tag">Frescadel</span></div>
-    </div>
-    <div class="rv d1">
-      <span class="label">Our fruit & vegetable ranges</span>
-      <ul class="cat-list" role="tablist" id="catList">
-        <li><button role="tab" aria-selected="true">Fruits</button></li>
-        <li><button role="tab" aria-selected="false">Vegetables</button></li>
-        <li><button role="tab" aria-selected="false">Exotics</button></li>
-        <li><button role="tab" aria-selected="false">Bananas</button></li>
-        <li><button role="tab" aria-selected="false">Packed fresh</button></li>
-      </ul>
-      <div class="cat-desc" id="catDesc"><p>Berries, citrus, stone fruit and tropicals. A full fruit program all year, local in season and imported the rest of the time.</p></div>
-      <a class="link" href="products.html">Explore the exotic produce guide <i><svg><use href="#arr"/></svg></i></a>
-    </div>
-  </div>
-</section>
-
-<!-- FRESCADEL -->
-<section class="section" id="frescadel">
+<!-- WHO WE SERVE + DELIVERY -->
+<section class="section alt">
   <div class="wrap split">
     <div>
-      <span class="label rv" style="background:var(--dragon)">Frescadel · packaging division</span>
-      <h2 class="rv d1" style="margin-top:22px">Fill up on sunshine, every day</h2>
-      <p class="serif rv d2">Frescadel packs premium conventional and organic produce for national retailers, and builds exclusive lines that carry your brand.</p>
-      <ul class="ticks rv d2">
-        <li>Recyclable components, plus compostable and 100% recycled options</li>
-        <li>Bespoke or standard formats, built for shelf life and presentation</li>
-        <li>Private label from concept to production, in a space we've quadrupled</li>
-      </ul>
-      <a class="link rv d3" href="frescadel.html">Discover Frescadel <i><svg><use href="#arr"/></svg></i></a>
+      <span class="over">Who we serve</span>
+      <h2 style="margin:14px 0 16px">Built for food businesses</h2>
+      <p class="lead" style="margin-bottom:28px">Canadawide is a wholesaler: we supply businesses, not the public. Account holders order by phone with their representative or in person at our sales room.</p>
+      <div class="who">
+        <div><b>Grocery chains</b><span>National and regional grocers</span></div>
+        <div><b>Independent retailers</b><span>Independent grocers and specialty stores</span></div>
+        <div><b>Distributors</b><span>Regional distribution partners</span></div>
+        <div><b>Processors</b><span>Food processors and manufacturers</span></div>
+      </div>
     </div>
-    <div class="blob rv d1"><div class="splash"></div><div class="mask"><img src="assets/truck.jpg" alt="Frescadel-branded refrigerated trailer at the Canadawide warehouse" loading="lazy"></div></div>
+    <div>
+      <h3 style="margin-bottom:16px">Where we deliver</h3>
+      <div class="regions">
+        <div class="region hl"><b>Greater Montréal</b><span>Same day, often the same morning</span></div>
+        <div class="region"><b>Quebec</b><span>Refrigerated fleet</span></div>
+        <div class="region"><b>Ontario</b><span>Refrigerated fleet</span></div>
+        <div class="region"><b>The Maritimes</b><span>Refrigerated fleet</span></div>
+        <div class="region"><b>Western Canada</b><span>Refrigerated fleet</span></div>
+      </div>
+      <a class="btn btn-red" style="margin-top:28px" href="contact.html#account">Open an account <svg><use href="#arr"/></svg></a>
+    </div>
   </div>
 </section>
 
-<!-- SAFETY -->
-<section class="section safety" id="safety" style="background:var(--bg-2)">
+<!-- PRODUCE GUIDE TEASER -->
+<section class="section">
   <div class="wrap">
-    <span class="label rv" style="background:var(--lime)">Food safety & sustainability</span>
-    <h2 class="rv d1" style="margin-top:22px">Certified, traceable,<br><span class="hl banana">accountable</span></h2>
-    <div class="seals">
-      <a href="food-safety.html#certificates" class="seal rv" aria-label="CanadaGAP certificate"><span class="disc" style="background:var(--lime)"></span>
-        <svg class="ring" viewBox="0 0 180 180" aria-hidden="true"><defs><path id="c1" d="M90,90 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text><textPath href="#c1" textLength="446" lengthAdjust="spacing">Certified · Download PDF · Certified · PDF ·</textPath></text></svg>
-        <span class="mid">CanadaGAP<small>Option D</small></span></a>
-      <a href="food-safety.html#certificates" class="seal rv d1" aria-label="CFIA certificate"><span class="disc" style="background:var(--banana)"></span>
-        <svg class="ring" viewBox="0 0 180 180" aria-hidden="true"><defs><path id="c2" d="M90,90 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text><textPath href="#c2" textLength="446" lengthAdjust="spacing">Certified · Download PDF · Certified · PDF ·</textPath></text></svg>
-        <span class="mid">CFIA<small>Food inspection</small></span></a>
-      <a href="food-safety.html#certificates" class="seal rv d2" aria-label="Ecocert certificate"><span class="disc" style="background:var(--dragon)"></span>
-        <svg class="ring" viewBox="0 0 180 180" aria-hidden="true"><defs><path id="c3" d="M90,90 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text><textPath href="#c3" textLength="446" lengthAdjust="spacing">Organic · Download PDF · Organic · PDF ·</textPath></text></svg>
-        <span class="mid">Ecocert<small>Organic handling</small></span></a>
-      <a href="food-safety.html#certificates" class="seal rv d3" aria-label="EcoVadis commitment"><span class="disc" style="background:var(--sky)"></span>
-        <svg class="ring" viewBox="0 0 180 180" aria-hidden="true"><defs><path id="c4" d="M90,90 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text><textPath href="#c4" textLength="446" lengthAdjust="spacing">Committed · Sustainability · ESG ·</textPath></text></svg>
-        <span class="mid">EcoVadis<small>ESG member</small></span></a>
+    <div class="sh">
+      <div><span class="over">Exotic produce guide</span><h2>Know your exotics</h2></div>
+      <div class="side"><p class="lead">Storage temperatures, buying tips and serving ideas for 20 specialty fruits and vegetables, plus the communities and celebrations they're loved for.</p><a class="more" href="products.html">Browse the full guide <svg><use href="#arr"/></svg></a></div>
     </div>
-    <div class="zero rv">
-      <div class="num">0%</div>
-      <div><h3>of our organic matter goes to landfill</h3><p class="serif">Imperfect-looking produce is sold at a reduced price, surplus goes to food banks, and the rest is composted or turned into animal feed.</p></div>
+    <div class="guide four">
+      <a class="gcard rv" href="products.html#mangosteen"><div class="ph"><img src="assets/guide/mangosteen.jpg" alt="Mangosteen" loading="lazy"><span class="type">Fruit</span><span class="sticker temp">13°<small>Celsius</small></span></div><div class="body"><h3>Mangosteen</h3><p>Small, juicy and fragrant white flesh from a Southeast Asian tree.</p></div></a>
+      <a class="gcard rv d1" href="products.html#maracuya"><div class="ph"><img src="assets/guide/maracuya.jpg" alt="Maracuya" loading="lazy"><span class="type">Fruit</span><span class="sticker temp teal">7–10°<small>Celsius</small></span></div><div class="body"><h3>Maracuya</h3><p>Yellow passion fruit with a more tart, intense flavour.</p></div></a>
+      <a class="gcard rv d2" href="products.html#bokchoy"><div class="ph"><img src="assets/guide/bokchoy.jpg" alt="Bok choy" loading="lazy"><span class="type">Vegetable</span><span class="sticker temp">0–2°<small>Celsius</small></span></div><div class="body"><h3>Bok choy</h3><p>A leafy cabbage-family green cultivated in China for millennia.</p></div></a>
+      <a class="gcard rv d3" href="products.html#breadfruit"><div class="ph"><img src="assets/guide/breadfruit.jpg" alt="Breadfruit" loading="lazy"><span class="type">Fruit</span><span class="sticker temp teal">12–14°<small>Celsius</small></span></div><div class="body"><h3>Breadfruit</h3><p>Cooked, its flesh resembles fresh bread, hence the name.</p></div></a>
     </div>
   </div>
 </section>
 
-<!-- VISIT + FAQ -->
-<section class="section" id="visit">
-  <div class="wrap visit-grid">
-    <aside class="hours rv">
-      <h3>Open at 3 a.m.<br>because produce is</h3>
-      <div class="status js-status"><span class="dot"></span><span class="js-status-text">Sales room</span></div>
-      <table aria-label="Sales room hours">
-        <tr data-d="1"><td>Monday</td><td>3:00 – 12:00</td></tr>
-        <tr data-d="2"><td>Tuesday</td><td>3:00 – 12:00</td></tr>
-        <tr data-d="3"><td>Wednesday</td><td>3:00 – 12:00</td></tr>
-        <tr data-d="4"><td>Thursday</td><td>3:00 – 12:00</td></tr>
-        <tr data-d="5"><td>Friday</td><td>3:00 – 12:00</td></tr>
-        <tr data-d="6"><td>Saturday</td><td>4:00 – 11:00</td></tr>
-        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
-      </table>
-      <p class="addr">1370 De Beauharnois West, Montréal<br>Indoor parking for loading your orders</p>
-    </aside>
-    <div class="faq rv d1">
-      <details open><summary>How do I open an account?<i></i></summary><div class="a">Send us the contact form and a sales representative will reach out shortly. You can also drop by the sales room in person.</div></details>
-      <details><summary>Can the public buy from Canadawide?<i></i></summary><div class="a">We're a wholesaler, so we mainly serve grocery chains, independent retailers, distributors and food processors.</div></details>
-      <details><summary>Where do you deliver?<i></i></summary><div class="a">Quebec, Ontario, the Maritimes and Western Canada. Greater Montréal orders are delivered the same day, often the same morning.</div></details>
-      <details><summary>How do I check prices and availability?<i></i></summary><div class="a">Availability changes with arrivals and seasons, so your account representative will give you up-to-date stock and pricing.</div></details>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
+<!-- QUALITY BAND -->
+<section class="section band">
   <div class="wrap">
-    <h2 class="rv">Let's talk fruits<br>& <span class="hl">vegetables!</span></h2>
-    <p class="serif rv d1">Looking for a product, a delivery program or a private-label line? Our sales team knows the market and will answer quickly.</p>
-    <div class="cta-ctas rv d2">
-      <a class="btn btn-cream" href="contact.html">Contact us <span class="ar"><svg><use href="#arr"/></svg></span></a>
-      <a class="btn btn-line" href="tel:+15143823232">514 382-3232</a>
+    <div class="sh">
+      <div><span class="over">Quality & food safety</span><h2>Fresh, because nothing is left to chance</h2></div>
+      <div class="side"><p class="lead">Every product follows the same cold chain from our docks to yours, monitored around the clock.</p><a class="more" href="food-safety.html">Food safety & certificates <svg><use href="#arr"/></svg></a></div>
+    </div>
+    <div class="points">
+      <div class="point rv"><span class="num">9-point</span><h3>Inspection on arrival</h3><p>Every delivery is checked before it's accepted into stock.</p></div>
+      <div class="point rv d1"><span class="num">30 min</span><h3>Temperature checks</h3><p>Temperature and humidity are logged every half hour, day and night.</p></div>
+      <div class="point rv d2"><span class="num">0%</span><h3>Sent to landfill</h3><p>Surplus goes to food banks, compost or animal feed, never to landfill.</p></div>
+    </div>
+    <div class="cert-row">
+      <span class="cert-chip"><svg><use href="#shield"/></svg>CanadaGAP</span>
+      <span class="cert-chip"><svg><use href="#shield"/></svg>CFIA licensed</span>
+      <span class="cert-chip"><svg><use href="#leaf"/></svg>Ecocert organic</span>
+      <span class="cert-chip"><svg><use href="#leaf"/></svg>EcoVadis committed</span>
     </div>
   </div>
 </section>
+
+<!-- VISIT / CONTACT -->
+<section class="section">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="over">Visit or call</span><h2>Our day starts at 3 a.m.</h2></div>
+      <div class="side"><p class="lead">Walk our sales room's seven refrigerated rooms and load your order in the indoor parking, or call your representative.</p><a class="more" href="contact.html">All contact details <svg><use href="#arr"/></svg></a></div>
+    </div>
+    <div class="visit">
+      <div class="panel rv">
+        <span class="status js-status" data-long><span class="dot"></span><span class="js-status-text">Sales room</span></span>
+        <h3>Sales room</h3>
+        <p class="addr">1370 De Beauharnois West, Montréal</p>
+        <table class="hrs" aria-label="Sales room hours">
+          <tr data-d="1"><td>Monday</td><td>3:00 – 12:00</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>3:00 – 12:00</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>3:00 – 12:00</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>3:00 – 12:00</td></tr>
+          <tr data-d="5"><td>Friday</td><td>3:00 – 12:00</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>4:00 – 11:00</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="panel rv d1">
+        <h3>Head office</h3>
+        <p class="addr">1370 De Beauharnois West, Suite 200<br>Montréal, QC H4N 1J5</p>
+        <table class="hrs" aria-label="Head office hours">
+          <tr><td>Monday – Friday</td><td>7:30 – 16:30</td></tr>
+          <tr><td>Saturday</td><td>7:30 – 11:00</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <a class="go" href="https://www.google.com/maps/search/?api=1&query=1370+De+Beauharnois+West+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Get directions</a>
+      </div>
+      <div class="panel rv d2">
+        <h3>Talk to us</h3>
+        <p class="addr">Our team answers quickly, from orders to new accounts.</p>
+        <div class="lines">
+          <a href="tel:+15143823232"><small>Main line</small><b>514 382-3232</b></a>
+          <a href="tel:+18005675123"><small>Toll free</small><b>1-800-567-5123</b></a>
+          <a href="mailto:info@canadawidefruits.com"><small>Email</small><b>info@canadawidefruits.com</b></a>
+        </div>
+        <a class="go" href="contact.html#team"><svg><use href="#arr"/></svg>Find someone on our team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<!-- floating info card -->
-<aside class="info" id="info" aria-label="Sales room status">
-  <div class="pic"><img src="assets/tomato.png" alt=""></div>
-  <div class="b">
-    <span class="t">Sales room</span>
-    <h4 class="js-status"><span class="dot"></span><span class="js-status-text">Checking…</span></h4>
-    <p class="js-status-sub">1370 De Beauharnois West, Montréal</p>
-  </div>
-  <button class="x" id="infoClose" aria-label="Close">×</button>
-</aside>
-
-
 <footer>
-  <div class="foot-card">
-    <div class="foot-photo"><img src="assets/hero-poster.jpg" alt="Canadawide warehouse in Montréal" loading="lazy"></div>
-    <div class="foot-body">
-      <div>
-        <h4>Navigation</h4>
-        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="products.html">Exotic produce guide</a></li><li><a href="frescadel.html">Frescadel packaging</a></li><li><a href="food-safety.html">Food safety & sustainability</a></li><li><a href="contact.html">Contact & team</a></li></ul>
-      </div>
-      <div>
-        <h4>Canadawide</h4>
-        <ul><li>1370 De Beauharnois West, Office 200</li><li>Montréal, QC H4N 1J5</li><li><a href="tel:+15143823232">514 382-3232</a></li><li><a href="tel:+18005675123">1-800-567-5123</a></li><li><a href="mailto:info@canadawidefruits.com">info@canadawidefruits.com</a></li></ul>
-      </div>
-      <div class="newsbox">
-        <h4>Stay in season</h4>
-        <form class="news" onsubmit="event.preventDefault()"><input type="email" placeholder="Email address" aria-label="Email address"><button aria-label="Subscribe"><svg><use href="#arr"/></svg></button></form>
-        <ul style="margin-top:12px"><li>Arrivals, new products and market news.</li></ul>
+  <div class="wrap">
+    <div class="foot">
+      <div class="brand-col">
+        <img src="assets/logo-dark.png" alt="Fruits Canadawide">
+        <p>Wholesaler, importer, distributor and packer of fresh fruits and vegetables. Family-owned in Montréal since 1983.</p>
         <div class="social">
           <a href="https://www.instagram.com/canadawidefruits/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
           <a href="https://www.linkedin.com/company/canadawide-fruits" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
           <a href="https://www.facebook.com/canadawidefruits" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.6 2.1 15.6 2 14.5 2 12 2 10.4 3.5 10.4 6.2V8H8v3.2h2.4V22H14V11.2h2.6L17 8Z"/></svg></a>
+          <a href="https://www.youtube.com/@canadawide225" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15V9l5.2 3Z"/></svg></a>
           <a href="https://www.tiktok.com/@canadawide.fruits" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.3 6.2V8.7a7.9 7.9 0 0 0 4.4 1.3V6.7a4.6 4.6 0 0 1-4.4-4.7Z"/></svg></a>
         </div>
       </div>
-      <div class="foot-bottom"><span>© 2026 Canadawide Fruits</span><span>Redesign concept · v2</span></div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="about.html">About us</a></li><li><a href="about.html#facilities">Our facilities</a></li><li><a href="about.html#community">Community</a></li><li><a href="contact.html#team">Our team</a></li></ul>
+      </div>
+      <div>
+        <h4>Products & services</h4>
+        <ul><li><a href="products.html">Exotic produce guide</a></li><li><a href="frescadel.html">Packaging & private label</a></li><li><a href="food-safety.html">Food safety & certificates</a></li><li><a href="food-safety.html#sustainability">Sustainability</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li>1370 De Beauharnois West, Suite 200<br>Montréal, QC H4N 1J5</li><li><a href="tel:+15143823232">514 382-3232</a> · <a href="tel:+18005675123">1-800-567-5123</a></li><li><a href="mailto:info@canadawidefruits.com">info@canadawidefruits.com</a></li><li><a href="contact.html#faq">FAQ</a></li></ul>
+      </div>
     </div>
+    <div class="foot-bottom"><span>© 2026 Canadawide Fruits</span><span>Redesign concept · v4</span></div>
   </div>
 </footer>
 

@@ -1,8 +1,8 @@
-# Canadawide — website redesign concept (v3)
+# Canadawide — website redesign concept (v4)
 
-A concept for the Canadawide Fruits website redesign, inspired by the playful, colour-blocked style of
-greype-france.com and gen-v.com: chunky rounded headlines, tilted highlight labels, a video hero in a rounded frame,
-stacked colour cards, organic photo shapes and a scroll-driven photo reveal. Light (cream) mode by default, with a dark mode toggle.
+A concept for the Canadawide Fruits website redesign. The look is built from Canadawide's own brand:
+the red and teal of the logo, the Archivo typeface at wide widths (echoing the italic wordmark), a strict grid,
+produce photography, and a round produce-sticker motif. Light mode by default, with a dark mode toggle.
 
 It's a design preview, not the production site.
 
@@ -10,12 +10,12 @@ It's a design preview, not the production site.
 
 | Page | What's on it |
 | --- | --- |
-| `index.html` | Home: video hero, intro, warehouse reveal, expertise cards, product ranges, Frescadel, food safety, sales room + FAQ |
+| `index.html` | Home: video hero, key facts, services, customers and delivery regions, produce guide preview, quality, visit and contact |
 | `products.html` | Exotic Produce Guide: 20 products with storage temperature, buying tips, nutrition and serving ideas; filters by type and community; upcoming celebrations calendar |
 | `frescadel.html` | Frescadel packaging division: brands, eco-responsible packaging, private-label process |
 | `food-safety.html` | Certificates (links to the official PDFs), quality process, zero-landfill loop, EcoVadis, Bill S-211 report |
-| `about.html` | Story timeline, mission / values / vision, leadership, causes we support |
-| `contact.html` | Head office, sales room (live open/closed status) and warehouse, account request form, searchable team directory |
+| `about.html` | Story timeline, facilities and numbers, mission / values / vision, leadership, causes we support |
+| `contact.html` | Locations and hours (live sales-room status), account request form, searchable team directory, FAQ |
 
 ## How it's built
 
