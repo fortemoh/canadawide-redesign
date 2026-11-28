@@ -678,3 +678,6 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 /* warehouse caption: numbers highlighted inside the sentence */
 .reveal-chip{padding:14px 18px}
 .reveal-chip mark{background:var(--banana);color:var(--ink);font-weight:800;padding:.05em .28em;border-radius:.3em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* hero line: one line on wide screens, two balanced lines on phones */
+@media (max-width:680px){.hero h1.hero-serif{white-space:normal;text-wrap:balance;font-size:clamp(18px,5.2vw,22px);max-width:20em;margin-inline:auto}}
