@@ -33,7 +33,7 @@ PAGES = [
 ]
 
 HEAD = """<!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,10 +41,9 @@ HEAD = """<!doctype html>
 <meta name="description" content="{desc}">
 <!-- Design concept preview: keep it out of search results so it never competes with the live site -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#fff7e3">
+<meta name="theme-color" content="#0d241b">
 <script>
   document.documentElement.classList.add('js');
-  try {{ const t = localStorage.getItem('cw-theme'); if (t) document.documentElement.dataset.theme = t; }} catch (e) {{}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

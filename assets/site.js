@@ -7,15 +7,8 @@
   const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
   window.CW = { $, $$, reduce, clamp };
 
-  /* theme toggle */
-  const themeMeta = $('meta[name=theme-color]');
-  const syncMeta = () => { if (themeMeta) themeMeta.content = root.dataset.theme === 'dark' ? '#0d241b' : '#fff7e3'; };
-  syncMeta();
-  $('#themeBtn')?.addEventListener('click', () => {
-    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    syncMeta();
-    try { localStorage.setItem('cw-theme', root.dataset.theme); } catch (e) {}
-  });
+  /* dark mode only: clear any light/dark choice saved by earlier versions of the site */
+  try { localStorage.removeItem('cw-theme'); } catch (e) {}
 
   /* nav hides on scroll down, returns on scroll up */
   const nav = $('#nav'); let lastY = scrollY;
