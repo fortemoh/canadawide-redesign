@@ -129,3 +129,28 @@
     g.dispatchEvent(new CustomEvent('chips', {detail: b.dataset.v}));
   }));
 })();
+
+/* Hero line: size it so it is exactly as wide as the row of buttons under it,
+   so the two line up edge to edge at every screen width. */
+(() => {
+  const line = document.querySelector('.hero h1.hero-serif');
+  const row = document.querySelector('.hero .hero-ctas');
+  if (!line || !row) return;
+  const fit = () => {
+    line.style.fontSize = '';
+    const btns = [...row.children].map(b => b.getBoundingClientRect());
+    if (!btns.length) return;
+    const target = Math.max(...btns.map(r => r.right)) - Math.min(...btns.map(r => r.left));
+    const range = document.createRange();
+    range.selectNodeContents(line);
+    const now = range.getBoundingClientRect().width;
+    const size = parseFloat(getComputedStyle(line).fontSize);
+    if (!now || !target) return;
+    const next = Math.max(14, Math.min(40, size * target / now));
+    line.style.fontSize = next.toFixed(2) + 'px';
+  };
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  let t;
+  addEventListener('resize', () => { clearTimeout(t); t = setTimeout(fit, 80); });
+})();
