@@ -110,16 +110,6 @@
   }
   if ($('.js-status')) { paint(); setInterval(paint, 60000); }
 
-  /* floating info card: appears after the hero, dismissible */
-  const info = $('#info');
-  if (info) {
-    let closed = false;
-    const exp = $('#expertise'), small = matchMedia('(max-width:600px)');
-    const sync = () => { if (closed) return; info.classList.toggle('gone', scrollY < innerHeight * .6 || innerHeight + scrollY > document.body.scrollHeight - 420); info.classList.toggle('mini', small.matches || (exp && exp.getBoundingClientRect().top < innerHeight * .5)); };
-    sync(); addEventListener('scroll', sync, {passive:true});
-    $('#infoClose')?.addEventListener('click', () => { closed = true; info.classList.add('gone'); });
-  }
-
   /* generic chip groups: one pressed at a time */
   $$('[data-chips]').forEach(g => g.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
