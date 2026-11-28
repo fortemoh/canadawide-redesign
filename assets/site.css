@@ -728,5 +728,3 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 @media (max-width:1140px){.nav-links,.nav .lang{display:none}.burger{display:grid}}
 @media (max-width:760px){.nav .btn-red{display:none}}
 @media (max-width:600px){.fres-btn{display:none}.nav-pill > .logo{margin:0 8px}}
-.nav-pill > .logo img{height:44px}
-@media (max-width:600px){.nav-pill > .logo img{height:40px}}
