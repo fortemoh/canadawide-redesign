@@ -191,7 +191,7 @@ const CELEBRATIONS = [
           <div class="fact wide"><h4>Nutrition</h4><p>${esc(p.nut)}</p></div>
         </div>
         <div><h4 style="margin:0 0 8px;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:17px">Popular with</h4><div class="cms" style="display:flex;gap:6px;flex-wrap:wrap">${p.cm.map(cmTag).join('')}</div></div>
-        <a class="btn btn-main" href="contact.html#account" style="align-self:flex-start">Ask about availability <span class="ar"><svg><use href="#arr"/></svg></span></a>
+        <a class="btn btn-red" href="contact.html#account" style="align-self:flex-start">Ask about availability <span class="ar"><svg><use href="#arr"/></svg></span></a>
       </div>`;
     dlg.showModal();
     history.replaceState(null, '', '#' + p.id);

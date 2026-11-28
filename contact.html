@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=8dc24372">
+<link rel="stylesheet" href="assets/site.css?v=bf882141">
 </head>
 <body data-page="contact">
 
@@ -51,7 +51,7 @@
     <div class="nav-right">
       <a class="lang" href="#" aria-label="Français">FR</a>
       <button class="theme" id="themeBtn" aria-label="Switch light / dark mode"><svg class="sun"><use href="#sun"/></svg><svg class="moon"><use href="#moon"/></svg></button>
-      <a class="btn btn-main" href="contact.html" data-page="contact" aria-current="page">Contact us</a>
+      <a class="btn btn-red" href="contact.html" data-page="contact" aria-current="page">Contact us</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -63,13 +63,13 @@
 <main id="top">
 
 <section class="phero">
-  <div class="phero-frame" style="--c:var(--banana)">
-    <div class="crumb rise"><a href="index.html">Home</a> / <span>Contact & team</span></div>
-    <h1 class="rise r1">Let's<br><span class="hl dragon">talk</span></h1>
-    <p class="lede rise r2">Open an account, check on an order or find the right person on our team. We're up early: the sales room opens at 3 a.m.</p>
+  <div class="phero-frame" style="--c:var(--red);color:var(--cream)">
+    <div class="crumb rise" style="background:rgba(255,247,227,.16);color:var(--cream)"><a href="index.html">Home</a> / <span>Contact & team</span></div>
+    <h1 class="rise r1" style="color:var(--cream)">Let's<br><span class="hl banana">talk</span></h1>
+    <p class="lede rise r2" style="color:rgba(255,247,227,.88)">Open an account, check on an order or find the right person on our team. We're up early: the sales room opens at 3 a.m.</p>
     <div class="ctas rise r2">
       <a class="btn btn-cream" href="#account">Become a customer <span class="ar"><svg><use href="#arr"/></svg></span></a>
-      <a class="btn btn-line" style="color:var(--ink);box-shadow:inset 0 0 0 2px rgba(16,41,31,.25)" href="#team">Find someone</a>
+      <a class="btn btn-ghost" href="#team">Find someone</a>
     </div>
   </div>
 </section>
@@ -149,7 +149,7 @@
         <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
         <div class="field wide"><label for="f-email">Work email</label><input id="f-email" type="email" autocomplete="email"></div>
         <div class="field wide"><label for="f-msg">What are you looking for?</label><textarea id="f-msg" placeholder="Products, volumes, delivery days…"></textarea></div>
-        <div class="field wide"><button class="btn btn-main" type="submit" style="justify-content:center">Send my request <span class="ar"><svg><use href="#arr"/></svg></span></button></div>
+        <div class="field wide"><button class="btn btn-red" type="submit" style="justify-content:center">Send my request <span class="ar"><svg><use href="#arr"/></svg></span></button></div>
       </div>
     </form>
   </div>
