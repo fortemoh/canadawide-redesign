@@ -1,8 +1,9 @@
-# Canadawide — website redesign concept (v5)
+# Canadawide — website redesign concept (v6)
 
-A concept for the Canadawide Fruits website redesign: a colourful produce palette (banana, lime, dragon fruit, sky)
-around the logo red, Bricolage Grotesque headlines at moderate sizes, gently rounded cards on a clear grid,
-and a round produce-sticker motif. Each inner page has its own colour. Light mode by default, with a dark mode toggle.
+A colourful, playful concept for the Canadawide Fruits website: produce colours (banana, lime, dragon fruit, sky),
+a video hero, colour cards, a scroll-driven warehouse reveal and a live sales-room status card. This version tones
+the previous colourful design down: Bricolage Grotesque headlines at moderate sizes instead of the rounded bubble font,
+gentler tilts and corners, and a hero headline merged with the Montréal description. Light mode by default, with a dark mode toggle.
 
 It's a design preview, not the production site.
 
@@ -10,12 +11,12 @@ It's a design preview, not the production site.
 
 | Page | What's on it |
 | --- | --- |
-| `index.html` | Home: video hero, key facts, services, customers and delivery regions, produce guide preview, quality, visit and contact |
+| `index.html` | Home: video hero, intro, warehouse reveal, expertise cards, product ranges, Frescadel, food safety, sales room + FAQ |
 | `products.html` | Exotic Produce Guide: 20 products with storage temperature, buying tips, nutrition and serving ideas; filters by type and community; upcoming celebrations calendar |
 | `frescadel.html` | Frescadel packaging division: brands, eco-responsible packaging, private-label process |
 | `food-safety.html` | Certificates (links to the official PDFs), quality process, zero-landfill loop, EcoVadis, Bill S-211 report |
-| `about.html` | Story timeline, facilities and numbers, mission / values / vision, leadership, causes we support |
-| `contact.html` | Locations and hours (live sales-room status), account request form, searchable team directory, FAQ |
+| `about.html` | Story timeline, mission / values / vision, leadership, causes we support |
+| `contact.html` | Head office, sales room (live open/closed status) and warehouse, account request form, searchable team directory |
 
 ## How it's built
 

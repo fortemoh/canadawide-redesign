@@ -1,14 +1,14 @@
 /* Team directory (from canadawidefruits.com/contact). Office extensions only; mobile numbers are left out on purpose. */
 const DEPTS = {
-  management: {label:'Management', c:'#d81f35'},
-  sales: {label:'Purchasing & sales', c:'#00806f'},
-  organic: {label:'Organic products', c:'#4d8f2a'},
-  marketing: {label:'Marketing', c:'#c2416b'},
-  logistics: {label:'Logistics', c:'#2f7fc1'},
-  accounting: {label:'Accounting', c:'#6d5bd0'},
-  operations: {label:'Operations', c:'#c96a12'},
-  safety: {label:'Food safety', c:'#0e7490'},
-  hr: {label:'Human resources', c:'#7a6a3a'},
+  management: {label:'Management', c:'#ffc83d'},
+  sales: {label:'Purchasing & sales', c:'#cde35a'},
+  organic: {label:'Organic products', c:'#7fd3a8'},
+  marketing: {label:'Marketing', c:'#f7a8c8'},
+  logistics: {label:'Logistics', c:'#a9d8f5'},
+  accounting: {label:'Accounting', c:'#c6b7f2'},
+  operations: {label:'Operations', c:'#ffb347'},
+  safety: {label:'Food safety', c:'#ff9f6b'},
+  hr: {label:'Human resources', c:'#e9d8a6'},
 };
 
 const TEAM = [
@@ -81,7 +81,7 @@ const TEAM = [
     grid.innerHTML = list.length ? list.map(p => `
       <article class="person">
         <span class="avatar" style="--cm:${DEPTS[p.dept].c}">${initials(p.name)}</span>
-        <div class="who2"><b>${esc(p.name)}</b><span class="role">${esc(p.role)}</span>
+        <div class="who"><b>${esc(p.name)}</b><span class="role">${esc(p.role)}</span>
           <span class="tag-cm dept" style="--cm:${DEPTS[p.dept].c}">${DEPTS[p.dept].label}</span>
           <div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>
         </div>

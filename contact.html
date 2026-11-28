@@ -7,16 +7,16 @@
 <meta name="description" content="Head office, sales room and warehouse hours, a form to open an account, and our full team directory.">
 <!-- Design concept preview: keep it out of search results so it never competes with the live site -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#fcfaf5">
+<meta name="theme-color" content="#fff7e3">
 <script>
   document.documentElement.classList.add('js');
   try { const t = localStorage.getItem('cw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=83a44710">
+<link rel="stylesheet" href="assets/site.css?v=e6d4fd2a">
 </head>
 <body data-page="contact">
 
@@ -35,77 +35,64 @@
   <symbol id="box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Z"/><path d="m3 7.5 9 4.5 9-4.5M12 12v9"/></symbol>
 </svg>
 
-<header class="site-head" id="head">
-  <div class="util">
-    <div class="wrap">
-      <span class="live js-status"><span class="dot"></span><span>Sales room · <span class="js-status-text">checking hours</span></span></span>
-      <a class="hide-s" href="tel:+15143823232">514 382-3232</a>
-      <a class="hide-s" href="mailto:info@canadawidefruits.com">info@canadawidefruits.com</a>
-      <a class="sp lang" href="#" aria-label="Français">FR</a>
-    </div>
-  </div>
-  <div class="nav">
-    <div class="wrap">
-      <a class="logo" href="index.html" aria-label="Canadawide home">
-        <img class="l-dark" src="assets/logo-dark.png" alt="Fruits Canadawide">
-        <img class="l-light" src="assets/logo.png" alt="Fruits Canadawide">
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="about.html" data-page="about">About us</a>
-        <a href="products.html" data-page="products">Produce guide</a>
-        <a href="frescadel.html" data-page="frescadel">Packaging</a>
-        <a href="food-safety.html" data-page="food-safety">Food safety</a>
-        <a href="contact.html" data-page="contact" aria-current="page">Contact</a>
-      </nav>
-      <div class="nav-right">
-        <button class="theme" id="themeBtn" aria-label="Switch light / dark mode"><svg class="sun"><use href="#sun"/></svg><svg class="moon"><use href="#moon"/></svg></button>
-        <a class="btn btn-red btn-sm" href="contact.html#account">Open an account</a>
-        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
-      </div>
+<header class="nav" id="nav">
+  <div class="nav-pill">
+    <a class="logo" href="index.html" aria-label="Canadawide home">
+      <img class="l-dark" src="assets/logo-dark.png" alt="Fruits Canadawide">
+      <img class="l-light" src="assets/logo.png" alt="Fruits Canadawide">
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="about.html" data-page="about">About</a>
+      <a href="products.html" data-page="products">Produce guide</a>
+      <a href="frescadel.html" data-page="frescadel">Frescadel</a>
+      <a href="food-safety.html" data-page="food-safety">Food safety</a>
+      <a href="contact.html#team" data-page="team">Our team</a>
+    </nav>
+    <div class="nav-right">
+      <a class="lang" href="#" aria-label="Français">FR</a>
+      <button class="theme" id="themeBtn" aria-label="Switch light / dark mode"><svg class="sun"><use href="#sun"/></svg><svg class="moon"><use href="#moon"/></svg></button>
+      <a class="btn btn-red" href="contact.html" data-page="contact" aria-current="page">Contact us</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
 </header>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" data-page="home">Home</a>
-  <a href="about.html" data-page="about">About us</a>
-  <a href="products.html" data-page="products">Produce guide</a>
-  <a href="frescadel.html" data-page="frescadel">Packaging</a>
-  <a href="food-safety.html" data-page="food-safety">Food safety</a>
-  <a href="contact.html" data-page="contact" aria-current="page">Contact</a>
-  <a class="btn btn-red" href="contact.html#account">Open an account</a>
+  <a href="index.html" data-page="home">Home</a><a href="about.html" data-page="about">About</a><a href="products.html" data-page="products">Produce guide</a><a href="frescadel.html" data-page="frescadel">Frescadel</a><a href="food-safety.html" data-page="food-safety">Food safety</a><a href="contact.html" data-page="contact" aria-current="page">Contact us</a>
 </div>
 
 <main id="top">
 
-<section class="ph-head">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
-    <div class="sh" style="margin-bottom:34px">
-      <div><span class="over rise">Contact</span><h1 class="rise r1" style="margin:14px 0 0">Talk to Canadawide</h1></div>
-      <div class="side rise r2"><p class="lead">Open an account, check on an order or find the right person on our team.</p></div>
+<section class="phero">
+  <div class="phero-frame" style="--c:var(--red);color:var(--cream)">
+    <div class="crumb rise" style="background:rgba(255,247,227,.16);color:var(--cream)"><a href="index.html">Home</a> / <span>Contact & team</span></div>
+    <h1 class="rise r1" style="color:var(--cream)">Let's<br><span class="hl banana">talk</span></h1>
+    <p class="lede rise r2" style="color:rgba(255,247,227,.88)">Open an account, check on an order or find the right person on our team. We're up early: the sales room opens at 3 a.m.</p>
+    <div class="ctas rise r2">
+      <a class="btn btn-cream" href="#account">Become a customer <span class="ar"><svg><use href="#arr"/></svg></span></a>
+      <a class="btn btn-ghost" href="#team">Find someone</a>
     </div>
-    <div class="quick rise r2">
-      <a href="tel:+15143823232"><small>Main line</small><b>514 382-3232</b></a>
-      <a href="tel:+18005675123"><small>Toll free</small><b>1-800-567-5123</b></a>
-      <div><small>Fax</small><b>514 382-6830</b></div>
-      <a href="mailto:info@canadawidefruits.com"><small>Email</small><b>info@canadawidefruits.com</b></a>
-    </div>
-    <div class="toc"><a href="#locations">Locations & hours</a><a href="#account">Open an account</a><a href="#team">Team directory</a><a href="#faq">FAQ</a></div>
   </div>
 </section>
 
-<section class="section" id="locations">
+<section class="section" style="padding-top:clamp(50px,7vw,90px)">
   <div class="wrap">
-    <div class="sh">
-      <div><span class="over">Locations & hours</span><h2>Where to find us</h2></div>
-      <div class="side"><p class="lead">Our sales room opens at 3 a.m. on weekdays, and Canadawide operates around the clock.</p></div>
-    </div>
-    <div class="visit">
-      <div class="panel rv">
+    <div class="places">
+      <article class="place rv" style="background:var(--banana);transform:rotate(-1deg)">
+        <span class="label" style="background:var(--ink);color:var(--cream);align-self:flex-start">Suite 200</span>
+        <h3>Head office</h3>
+        <p class="addr">1370 De Beauharnois West, Suite 200<br>Montréal, QC H4N 1J5</p>
+        <table aria-label="Head office hours">
+          <tr><td>Monday – Friday</td><td>7:30 – 16:30</td></tr>
+          <tr><td>Saturday</td><td>7:30 – 11:00</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <a class="go" href="https://www.google.com/maps/search/?api=1&query=1370+De+Beauharnois+West+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
+      </article>
+      <article class="place rv d1" style="background:var(--lime);transform:rotate(.8deg)">
         <span class="status js-status" data-long><span class="dot"></span><span class="js-status-text">Sales room</span></span>
         <h3>Sales room</h3>
-        <p class="addr">1370 De Beauharnois West, Montréal · indoor loading</p>
-        <table class="hrs" aria-label="Sales room hours">
+        <p class="addr">1370 De Beauharnois West<br>Montréal · indoor loading</p>
+        <table aria-label="Sales room hours">
           <tr data-d="1"><td>Monday</td><td>3:00 – 12:00</td></tr>
           <tr data-d="2"><td>Tuesday</td><td>3:00 – 12:00</td></tr>
           <tr data-d="3"><td>Wednesday</td><td>3:00 – 12:00</td></tr>
@@ -114,58 +101,55 @@
           <tr data-d="6"><td>Saturday</td><td>4:00 – 11:00</td></tr>
           <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
         </table>
-        <a class="go" href="https://www.google.com/maps/search/?api=1&query=1370+De+Beauharnois+West+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Get directions</a>
-      </div>
-      <div class="panel rv d1">
-        <h3>Head office</h3>
-        <p class="addr">1370 De Beauharnois West, Suite 200<br>Montréal, QC H4N 1J5</p>
-        <table class="hrs" aria-label="Head office hours">
-          <tr><td>Monday – Friday</td><td>7:30 – 16:30</td></tr>
-          <tr><td>Saturday</td><td>7:30 – 11:00</td></tr>
-          <tr><td>Sunday</td><td>Closed</td></tr>
-        </table>
-        <a class="go" href="https://www.google.com/maps/search/?api=1&query=1370+De+Beauharnois+West+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Get directions</a>
-      </div>
-      <div class="panel rv d2">
+        <a class="go" href="https://www.google.com/maps/search/?api=1&query=1370+De+Beauharnois+West+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
+      </article>
+      <article class="place rv d2" style="background:var(--sky);transform:rotate(-.6deg)">
+        <span class="label" style="background:var(--ink);color:var(--cream);align-self:flex-start">Since 2022</span>
         <h3>Warehouse</h3>
         <p class="addr">4747 Côte-Vertu Boulevard<br>Montréal, QC H4S 1C9</p>
-        <p class="muted" style="font-size:15px">Refrigerated storage, Frescadel packing and banana ripening rooms. Opened in 2022.</p>
-        <a class="go" href="https://www.google.com/maps/search/?api=1&query=4747+Cote-Vertu+Boulevard+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Get directions</a>
-      </div>
+        <p style="font-weight:600;font-size:14.5px;line-height:1.5">Our second warehouse: refrigerated storage, the Frescadel packing line and banana ripening rooms. Canadawide operates around the clock.</p>
+        <a class="go" href="https://www.google.com/maps/search/?api=1&query=4747+Cote-Vertu+Boulevard+Montreal+QC" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Directions</a>
+      </article>
+    </div>
+    <div class="quick">
+      <a class="rv" href="tel:+15143823232"><small>Main line</small><b>514 382-3232</b></a>
+      <a class="rv d1" href="tel:+18005675123"><small>Toll free</small><b>1-800-567-5123</b></a>
+      <div class="rv d2"><small>Fax</small><b>514 382-6830</b></div>
+      <a class="rv d3" href="mailto:info@canadawidefruits.com"><small>Email</small><b>info@canadawide&shy;fruits.com</b></a>
     </div>
   </div>
 </section>
 
-<section class="section alt" id="account">
+<section class="section" id="account" style="background:var(--bg-2)">
   <div class="wrap acct">
-    <div>
-      <span class="over">Open an account</span>
-      <h2 style="margin:14px 0 16px">Become a customer</h2>
-      <p class="lead" style="margin-bottom:24px">Tell us about your business and a sales representative will contact you shortly. We serve grocery chains, independent retailers, distributors and food processors.</p>
-      <ul class="checks">
+    <div class="side">
+      <span class="label rv">For grocers, retailers & processors</span>
+      <h2 class="rv d1" style="margin-top:20px">Open an<br><span class="hl">account</span></h2>
+      <p class="serif rv d2">Tell us about your business and a sales representative will contact you shortly. Canadawide is a wholesaler: we serve grocery chains, independent retailers, distributors and food processors.</p>
+      <ul class="perks rv d2">
         <li>2,500+ fresh products every day, conventional and organic</li>
         <li>Same-day delivery in Greater Montréal</li>
         <li>Delivery to Quebec, Ontario, the Maritimes and the West</li>
         <li>Order by phone with your rep, or in person at the sales room</li>
       </ul>
     </div>
-    <form class="formcard" data-concept="Concept only: this form isn't connected yet.">
+    <form class="formcard rv d1" data-concept="Concept only: this form isn't connected yet.">
       <div class="fgrid">
-        <div class="field wide"><span class="flab">Type of business</span>
-          <div class="radio-row" role="radiogroup" aria-label="Type of business">
+        <div class="field wide"><label>I am a…</label>
+          <div class="radio-row" role="radiogroup">
             <label><input type="radio" name="kind" checked><span>Independent grocer</span></label>
             <label><input type="radio" name="kind"><span>Grocery chain</span></label>
             <label><input type="radio" name="kind"><span>Distributor</span></label>
             <label><input type="radio" name="kind"><span>Food processor</span></label>
             <label><input type="radio" name="kind"><span>Other</span></label>
           </div></div>
-        <div class="field"><label for="f-co">Company</label><input id="f-co" autocomplete="organization"></div>
+        <div class="field"><label for="f-co">Company</label><input id="f-co" autocomplete="organization" placeholder="Marché Lafleur"></div>
         <div class="field"><label for="f-prov">Province</label><select id="f-prov"><option>Quebec</option><option>Ontario</option><option>New Brunswick</option><option>Nova Scotia</option><option>Prince Edward Island</option><option>Newfoundland and Labrador</option><option>Western Canada</option></select></div>
         <div class="field"><label for="f-name">Your name</label><input id="f-name" autocomplete="name"></div>
         <div class="field"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
         <div class="field wide"><label for="f-email">Work email</label><input id="f-email" type="email" autocomplete="email"></div>
-        <div class="field wide"><label for="f-msg">What are you looking for?</label><textarea id="f-msg" placeholder="Products, volumes, delivery days"></textarea></div>
-        <div class="field wide"><button class="btn btn-red" type="submit">Send my request <svg><use href="#arr"/></svg></button></div>
+        <div class="field wide"><label for="f-msg">What are you looking for?</label><textarea id="f-msg" placeholder="Products, volumes, delivery days…"></textarea></div>
+        <div class="field wide"><button class="btn btn-red" type="submit" style="justify-content:center">Send my request <span class="ar"><svg><use href="#arr"/></svg></span></button></div>
       </div>
     </form>
   </div>
@@ -173,33 +157,26 @@
 
 <section class="section" id="team">
   <div class="wrap">
-    <div class="toolbar">
-      <div><span class="over">Team directory</span><h2 style="margin-top:12px">Find the right person</h2></div>
-      <label class="searchbar"><svg><use href="#search"/></svg><input id="peopleSearch" type="search" placeholder="Search a name or role" aria-label="Search the team"><span class="count" id="peopleCount">50 people</span></label>
+    <div class="sec-head">
+      <div><span class="label rv" style="background:var(--dragon)">Our team</span><h2 class="rv d1" style="margin-top:20px">Find the<br><span class="hl">right person</span></h2></div>
+      <label class="searchbar rv d2"><svg><use href="#search"/></svg><input id="peopleSearch" type="search" placeholder="Search a name or role" aria-label="Search the team"><span class="count" id="peopleCount">50 people</span></label>
     </div>
-    <div class="filterbar">
+    <div class="filterbar rv">
       <div class="row"><span class="lbl">Department</span>
         <div class="chips" id="deptChips" data-chips="dept" role="group" aria-label="Filter by department"><button data-v="all" aria-pressed="true">Everyone</button></div></div>
     </div>
     <div class="people" id="people" aria-live="polite"></div>
-    <p class="muted" style="margin-top:20px;font-size:14px">Call 514 382-3232 and dial the extension to reach someone directly.</p>
+    <p class="rv" style="margin-top:22px;color:var(--muted);font-size:14px">Call 514 382-3232 and dial the extension to reach someone directly.</p>
   </div>
 </section>
 
-<section class="section alt" id="faq">
-  <div class="wrap split" style="align-items:start">
-    <div>
-      <span class="over">FAQ</span>
-      <h2 style="margin:14px 0 16px">Questions? We've got answers</h2>
-      <p class="lead">Still unsure? Call 514 382-3232 or write to info@canadawidefruits.com.</p>
-    </div>
-    <div class="faq">
-      <details open><summary>How do I open an account?<i></i></summary><div class="a">Fill in the form above and a representative will contact you shortly. You can also visit the sales room Monday to Friday from 3 a.m. to noon, and Saturday from 4 a.m. to 11 a.m.</div></details>
-      <details><summary>Can the public buy from Canadawide?<i></i></summary><div class="a">We're a fruit and vegetable wholesaler, so we primarily serve grocery chains, retailers and food processors.</div></details>
-      <details><summary>Can I order by phone?<i></i></summary><div class="a">Yes. Account holders place their orders with their sales representative.</div></details>
-      <details><summary>How do I check availability and prices?<i></i></summary><div class="a">Availability changes with arrivals and seasons, so your account representative will give you current stock and pricing.</div></details>
-      <details><summary>Where do you deliver, and is there a minimum?<i></i></summary><div class="a">We deliver to Quebec, Ontario, the Maritimes and Western Canada. Orders in Greater Montréal arrive the same day, often the same morning. Ask your representative about delivery minimums.</div></details>
-      <details><summary>What happens to product that doesn't meet your standards?<i></i></summary><div class="a">Very good product with altered appearance is sold at a reduced price in a separate section. Product unfit for consumption is composted.</div></details>
+<section class="cta small" id="talk">
+  <div class="wrap">
+    <h2 class="rv">Let's talk fruits<br>& <span class="hl">vegetables!</span></h2>
+    <p class="serif rv d1">Looking for a product, a delivery program or a private-label line? Our sales team knows the market and will answer quickly.</p>
+    <div class="cta-ctas rv d2">
+      <a class="btn btn-cream" href="contact.html#account">Become a customer <span class="ar"><svg><use href="#arr"/></svg></span></a>
+      <a class="btn btn-line" href="tel:+15143823232">514 382-3232</a>
     </div>
   </div>
 </section>
@@ -207,37 +184,34 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <div class="brand-col">
-        <img src="assets/logo-dark.png" alt="Fruits Canadawide">
-        <p>Wholesaler, importer, distributor and packer of fresh fruits and vegetables. Family-owned in Montréal since 1983.</p>
+  <div class="foot-card">
+    <div class="foot-photo"><img src="assets/hero-poster.jpg" alt="Canadawide warehouse in Montréal" loading="lazy"></div>
+    <div class="foot-body">
+      <div>
+        <h4>Navigation</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="products.html">Exotic produce guide</a></li><li><a href="frescadel.html">Frescadel packaging</a></li><li><a href="food-safety.html">Food safety & sustainability</a></li><li><a href="contact.html">Contact & team</a></li></ul>
+      </div>
+      <div>
+        <h4>Canadawide</h4>
+        <ul><li>1370 De Beauharnois West, Office 200</li><li>Montréal, QC H4N 1J5</li><li><a href="tel:+15143823232">514 382-3232</a></li><li><a href="tel:+18005675123">1-800-567-5123</a></li><li><a href="mailto:info@canadawidefruits.com">info@canadawidefruits.com</a></li></ul>
+      </div>
+      <div class="newsbox">
+        <h4>Stay in season</h4>
+        <form class="news" onsubmit="event.preventDefault()"><input type="email" placeholder="Email address" aria-label="Email address"><button aria-label="Subscribe"><svg><use href="#arr"/></svg></button></form>
+        <ul style="margin-top:12px"><li>Arrivals, new products and market news.</li></ul>
         <div class="social">
           <a href="https://www.instagram.com/canadawidefruits/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
           <a href="https://www.linkedin.com/company/canadawide-fruits" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
           <a href="https://www.facebook.com/canadawidefruits" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.6 2.1 15.6 2 14.5 2 12 2 10.4 3.5 10.4 6.2V8H8v3.2h2.4V22H14V11.2h2.6L17 8Z"/></svg></a>
-          <a href="https://www.youtube.com/@canadawide225" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15V9l5.2 3Z"/></svg></a>
           <a href="https://www.tiktok.com/@canadawide.fruits" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.3 6.2V8.7a7.9 7.9 0 0 0 4.4 1.3V6.7a4.6 4.6 0 0 1-4.4-4.7Z"/></svg></a>
         </div>
       </div>
-      <div>
-        <h4>Company</h4>
-        <ul><li><a href="about.html">About us</a></li><li><a href="about.html#facilities">Our facilities</a></li><li><a href="about.html#community">Community</a></li><li><a href="contact.html#team">Our team</a></li></ul>
-      </div>
-      <div>
-        <h4>Products & services</h4>
-        <ul><li><a href="products.html">Exotic produce guide</a></li><li><a href="frescadel.html">Packaging & private label</a></li><li><a href="food-safety.html">Food safety & certificates</a></li><li><a href="food-safety.html#sustainability">Sustainability</a></li></ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul><li>1370 De Beauharnois West, Suite 200<br>Montréal, QC H4N 1J5</li><li><a href="tel:+15143823232">514 382-3232</a> · <a href="tel:+18005675123">1-800-567-5123</a></li><li><a href="mailto:info@canadawidefruits.com">info@canadawidefruits.com</a></li><li><a href="contact.html#faq">FAQ</a></li></ul>
-      </div>
+      <div class="foot-bottom"><span>© 2026 Canadawide Fruits</span><span>Redesign concept · v6</span></div>
     </div>
-    <div class="foot-bottom"><span>© 2026 Canadawide Fruits</span><span>Redesign concept · v5</span></div>
   </div>
 </footer>
 
-<script src="assets/directory.js?v=be87aad8"></script>
-<script src="assets/site.js?v=0422b876"></script>
+<script src="assets/directory.js?v=9c9443a3"></script>
+<script src="assets/site.js?v=a136edc2"></script>
 </body>
 </html>

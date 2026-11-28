@@ -160,7 +160,7 @@ const CELEBRATIONS = [
       <button class="gcard" data-id="${p.id}" aria-haspopup="dialog">
         <div class="ph"><img src="assets/guide/${p.id}.jpg" alt="${esc(p.name)}" loading="lazy">
           <span class="type">${typeLabel[p.type]}</span>
-          <span class="sticker temp${p.t[1] <= 4 ? ' teal' : ''}">${p.t[0] === p.t[1] ? p.t[0] : p.t[0] + '–' + p.t[1]}°<small>Celsius</small></span></div>
+          <span class="temp"><svg><use href="#therm"/></svg>${tempLabel(p.t)}</span></div>
         <div class="body"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><div class="cms">${p.cm.map(cmTag).join('')}</div></div>
       </button>`).join('')
       : `<div class="empty"><h3>Nothing here yet</h3><p>Try another filter, or ask your rep: we carry 2,500+ products every day.</p></div>`;
@@ -178,20 +178,20 @@ const CELEBRATIONS = [
     body.innerHTML = `
       <div class="sheet-ph"><img src="assets/guide/${p.id}.jpg" alt="${esc(p.name)}"></div>
       <div class="sheet-body">
-        <span class="over">${typeLabel[p.type]}</span>
+        <div><span class="label" style="background:var(--lime)">${typeLabel[p.type]}</span></div>
         <h2 id="sheetTitle">${esc(p.name)}</h2>
         <p class="desc">${esc(p.desc)}</p>
-        <div class="fbox wide"><h4>Optimal storage</h4>
+        <div class="fact wide"><h4>Optimal storage</h4>
           <div class="tbar"><span class="rng" style="left:calc(${pos(p.t[0])}% - 6px);right:calc(${(100 - pos(p.t[1])).toFixed(1)}% - 6px)"></span><span class="lab" style="left:${((+pos(p.t[0]) + +pos(p.t[1])) / 2).toFixed(1)}%">${tempLabel(p.t)}</span></div>
           <div class="tticks"><span>–2 °C</span><span>+15 °C</span></div>
           <p style="margin-top:10px">Keeps ${esc(p.keep)}.</p></div>
         <div class="facts-grid">
-          <div class="fbox"><h4>Buying tip</h4><p>${esc(p.buy)}</p></div>
-          <div class="fbox"><h4>How to eat it</h4><p>${esc(p.eat)}</p></div>
-          <div class="fbox wide"><h4>Nutrition</h4><p>${esc(p.nut)}</p></div>
+          <div class="fact"><h4>Buying tip</h4><p>${esc(p.buy)}</p></div>
+          <div class="fact"><h4>How to eat it</h4><p>${esc(p.eat)}</p></div>
+          <div class="fact wide"><h4>Nutrition</h4><p>${esc(p.nut)}</p></div>
         </div>
-        <div><h4 style="margin:0 0 8px">Popular with</h4><div style="display:flex;gap:6px 14px;flex-wrap:wrap">${p.cm.map(cmTag).join('')}</div></div>
-        <a class="btn btn-red" href="contact.html#account" style="align-self:flex-start">Ask about availability <svg><use href="#arr"/></svg></a>
+        <div><h4 style="margin:0 0 8px;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:17px">Popular with</h4><div class="cms" style="display:flex;gap:6px;flex-wrap:wrap">${p.cm.map(cmTag).join('')}</div></div>
+        <a class="btn btn-red" href="contact.html#account" style="align-self:flex-start">Ask about availability <span class="ar"><svg><use href="#arr"/></svg></span></a>
       </div>`;
     dlg.showModal();
     history.replaceState(null, '', '#' + p.id);
