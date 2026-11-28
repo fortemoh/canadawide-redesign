@@ -8,7 +8,7 @@
 
   /* theme toggle */
   const themeMeta = $('meta[name=theme-color]');
-  const syncMeta = () => { if (themeMeta) themeMeta.content = root.dataset.theme === 'dark' ? '#0e1613' : '#f4f6f5'; };
+  const syncMeta = () => { if (themeMeta) themeMeta.content = root.dataset.theme === 'dark' ? '#0f1a15' : '#fcfaf5'; };
   syncMeta();
   $('#themeBtn')?.addEventListener('click', () => {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';

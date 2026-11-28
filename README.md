@@ -1,8 +1,8 @@
-# Canadawide — website redesign concept (v4)
+# Canadawide — website redesign concept (v5)
 
-A concept for the Canadawide Fruits website redesign. The look is built from Canadawide's own brand:
-the red and teal of the logo, the Archivo typeface at wide widths (echoing the italic wordmark), a strict grid,
-produce photography, and a round produce-sticker motif. Light mode by default, with a dark mode toggle.
+A concept for the Canadawide Fruits website redesign: a colourful produce palette (banana, lime, dragon fruit, sky)
+around the logo red, Bricolage Grotesque headlines at moderate sizes, gently rounded cards on a clear grid,
+and a round produce-sticker motif. Each inner page has its own colour. Light mode by default, with a dark mode toggle.
 
 It's a design preview, not the production site.
 

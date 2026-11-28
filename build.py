@@ -41,14 +41,14 @@ HEAD = """<!doctype html>
 <meta name="description" content="{desc}">
 <!-- Design concept preview: keep it out of search results so it never competes with the live site -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#f4f6f5">
+<meta name="theme-color" content="#fcfaf5">
 <script>
   document.documentElement.classList.add('js');
   try {{ const t = localStorage.getItem('cw-theme'); if (t) document.documentElement.dataset.theme = t; }} catch (e) {{}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 </head>
