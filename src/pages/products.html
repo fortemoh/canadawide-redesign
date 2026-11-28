@@ -1,0 +1,78 @@
+<main id="top">
+
+<section class="phero">
+  <div class="phero-frame" style="--c:var(--dragon)">
+    <div class="deco blobby" style="width:clamp(150px,17vw,250px);aspect-ratio:1;left:4%;top:20%;transform:rotate(-8deg)" data-par="-30"><img src="assets/guide/maracuya.jpg" alt=""></div>
+    <div class="deco blobby" style="width:clamp(130px,14vw,210px);aspect-ratio:1;right:5%;top:16%" data-par="40"><img src="assets/guide/mangosteen.jpg" alt=""></div>
+    <div class="deco blobby" style="width:clamp(110px,11vw,170px);aspect-ratio:1;right:15%;bottom:10%" data-par="-20"><img src="assets/guide/kumquat.jpg" alt=""></div>
+    <div class="crumb rise"><a href="index.html">Home</a> / <span>Produce guide</span></div>
+    <h1 class="rise r1">Exotic<br><span class="hl banana">produce guide</span></h1>
+    <p class="lede rise r2">Storage temperatures, buying tips and serving ideas for the exotic fruits and vegetables your customers are looking for, and the communities that love them.</p>
+    <div class="ctas rise r2">
+      <a class="btn btn-cream" href="#guide">Browse the guide <span class="ar"><svg><use href="#arr"/></svg></span></a>
+      <a class="btn btn-line" style="color:var(--ink);box-shadow:inset 0 0 0 2px rgba(16,41,31,.25)" href="#celebrations">Plan for the holidays</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="celebrations" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="label rv">Target your offer</span>
+        <h2 class="rv d1" style="margin-top:20px">Upcoming<br><span class="hl">celebrations</span></h2>
+      </div>
+      <p class="serif rv d2">Food is at the heart of every celebration. Stock your exotic section ahead of the dates that matter to the communities around your stores.</p>
+    </div>
+    <div class="celebs rv" id="celebs"></div>
+  </div>
+</section>
+
+<section class="section" id="guide" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rv">Find a<br>product</h2>
+      <label class="searchbar rv d1"><svg><use href="#search"/></svg><input id="guideSearch" type="search" placeholder="Search, e.g. mango, eggplant…" aria-label="Search the produce guide"><span class="count" id="guideCount">20 products</span></label>
+    </div>
+    <div class="filterbar rv">
+      <div class="row"><span class="lbl">Type</span>
+        <div class="chips" data-chips="type" role="group" aria-label="Filter by type">
+          <button data-v="all" aria-pressed="true">All</button><button data-v="fruit" aria-pressed="false">Fruits</button><button data-v="vegetable" aria-pressed="false">Vegetables</button><button data-v="nut" aria-pressed="false">Nuts</button>
+        </div></div>
+      <div class="row"><span class="lbl">Community</span>
+        <div class="chips" data-chips="cm" role="group" aria-label="Filter by community">
+          <button data-v="all" aria-pressed="true">All</button>
+          <button data-v="asian" aria-pressed="false" class="cm-asian"><span class="dotc" style="background:var(--cm)"></span>Asian</button>
+          <button data-v="arab" aria-pressed="false" class="cm-arab"><span class="dotc" style="background:var(--cm)"></span>Arab</button>
+          <button data-v="caribbean" aria-pressed="false" class="cm-caribbean"><span class="dotc" style="background:var(--cm)"></span>Caribbean</button>
+          <button data-v="greek" aria-pressed="false" class="cm-greek"><span class="dotc" style="background:var(--cm)"></span>Greek</button>
+          <button data-v="hispanic" aria-pressed="false" class="cm-hispanic"><span class="dotc" style="background:var(--cm)"></span>Hispanic</button>
+          <button data-v="indian" aria-pressed="false" class="cm-indian"><span class="dotc" style="background:var(--cm)"></span>Indian</button>
+          <button data-v="italian" aria-pressed="false" class="cm-italian"><span class="dotc" style="background:var(--cm)"></span>Italian</button>
+        </div></div>
+    </div>
+    <div class="guide" id="guideGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <div class="wrap">
+    <div class="statement rv">
+      <div>
+        <h2>Can't find it?<br><span class="hl banana">We'll source it.</span></h2>
+      </div>
+      <div>
+        <p>This guide covers our exotic specialties. We carry more than 2,500 fresh products every day, conventional and organic, and our buyers tap a network spanning 30+ countries to find what you need.</p>
+        <a class="btn btn-cream" href="contact.html#account" style="margin-top:24px">Ask your rep <span class="ar"><svg><use href="#arr"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <button class="sheet-close" id="sheetClose" aria-label="Close">×</button>
+  <div class="sheet-in" id="sheetBody"></div>
+</dialog>
+
+<!--#include cta-->
+</main>

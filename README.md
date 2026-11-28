@@ -1,15 +1,42 @@
-# Canadawide — website redesign concept (v2)
+# Canadawide — website redesign concept (v3)
 
-A homepage concept for the Canadawide Fruits website redesign, inspired by the playful, colour-blocked style of
+A concept for the Canadawide Fruits website redesign, inspired by the playful, colour-blocked style of
 greype-france.com and gen-v.com: chunky rounded headlines, tilted highlight labels, a video hero in a rounded frame,
 stacked colour cards, organic photo shapes and a scroll-driven photo reveal. Light (cream) mode by default, with a dark mode toggle.
 
 It's a design preview, not the production site.
 
-## What's here
+## Pages
 
-- `index.html`: the whole page (HTML, CSS and a little JavaScript, no build step)
-- `assets/`: logo (original + brightened dark-mode variant), product cutouts, warehouse and Frescadel truck photos, hero video poster
+| Page | What's on it |
+| --- | --- |
+| `index.html` | Home: video hero, intro, warehouse reveal, expertise cards, product ranges, Frescadel, food safety, sales room + FAQ |
+| `products.html` | Exotic Produce Guide: 20 products with storage temperature, buying tips, nutrition and serving ideas; filters by type and community; upcoming celebrations calendar |
+| `frescadel.html` | Frescadel packaging division: brands, eco-responsible packaging, private-label process |
+| `food-safety.html` | Certificates (links to the official PDFs), quality process, zero-landfill loop, EcoVadis, Bill S-211 report |
+| `about.html` | Story timeline, mission / values / vision, leadership, causes we support |
+| `contact.html` | Head office, sales room (live open/closed status) and warehouse, account request form, searchable team directory |
+
+## How it's built
+
+There's no framework. Each page is plain HTML generated from `src/`:
+
+- `src/partials/` holds the shared head pieces, nav, footer and closing call-to-action
+- `src/pages/` holds the body of each page
+- `assets/site.css` and `assets/site.js` are shared by every page; `assets/guide.js` and `assets/directory.js` hold the guide and team data
+
+After editing anything in `src/`, rebuild the pages:
+
+```bash
+python3 build.py
+```
+
+Then commit the regenerated `*.html` files along with your changes.
+
+## Content sources
+
+Product guide entries come from lexiquecanadawide.com; team, certificates, Frescadel and charity content from canadawidefruits.com.
+The team directory lists office extensions only; mobile numbers are intentionally left out.
 
 ## Hero video
 
@@ -26,6 +53,5 @@ Then open http://localhost:4321.
 
 ## Notes
 
-- The page has `noindex` set so search engines don't confuse it with the live site.
-- The FR link, newsletter field and certificate links are visual only.
-- The sales-room "open now" status is live and uses Montréal time.
+- Every page has `noindex` set so search engines don't confuse it with the live site.
+- The account form, newsletter field and FR link are visual only.
