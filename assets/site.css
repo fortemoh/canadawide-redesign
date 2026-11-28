@@ -674,3 +674,7 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 .steps-switch .cat-list{margin-top:0}
 .cat-desc .facts{display:flex;flex-wrap:wrap;gap:8px}
 .cat-desc .facts span{font-weight:800;font-size:13px;padding:7px 12px;border-radius:10px;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line)}
+
+/* warehouse caption: numbers highlighted inside the sentence */
+.reveal-chip{padding:14px 18px}
+.reveal-chip mark{background:var(--banana);color:var(--ink);font-weight:800;padding:.05em .28em;border-radius:.3em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
