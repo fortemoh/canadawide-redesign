@@ -120,7 +120,22 @@
   </div>
 </section>
 
-<section class="section" id="account" style="background:var(--bg-2)">
+<section class="section" id="team" style="background:var(--bg-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="label rv" style="background:var(--dragon)">Our team</span><h2 class="rv d1" style="margin-top:20px">Find the<br><span class="hl">right person</span></h2></div>
+      <label class="searchbar rv d2"><svg><use href="#search"/></svg><input id="peopleSearch" type="search" placeholder="Search a name or role" aria-label="Search the team"><span class="count" id="peopleCount">50 people</span></label>
+    </div>
+    <div class="filterbar rv">
+      <div class="row"><span class="lbl">Department</span>
+        <div class="chips" id="deptChips" data-chips="dept" role="group" aria-label="Filter by department"><button data-v="all" aria-pressed="true">Everyone</button></div></div>
+    </div>
+    <div class="people" id="people" aria-live="polite"></div>
+    <p class="rv" style="margin-top:22px;color:var(--muted);font-size:14px">Call 514 382-3232 and dial the extension to reach someone directly.</p>
+  </div>
+</section>
+
+<section class="section" id="account">
   <div class="wrap acct">
     <div class="side">
       <span class="label rv">For grocers, retailers & processors</span>
@@ -152,21 +167,6 @@
         <div class="field wide"><button class="btn btn-red" type="submit" style="justify-content:center">Send my request <span class="ar"><svg><use href="#arr"/></svg></span></button></div>
       </div>
     </form>
-  </div>
-</section>
-
-<section class="section" id="team">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><span class="label rv" style="background:var(--dragon)">Our team</span><h2 class="rv d1" style="margin-top:20px">Find the<br><span class="hl">right person</span></h2></div>
-      <label class="searchbar rv d2"><svg><use href="#search"/></svg><input id="peopleSearch" type="search" placeholder="Search a name or role" aria-label="Search the team"><span class="count" id="peopleCount">50 people</span></label>
-    </div>
-    <div class="filterbar rv">
-      <div class="row"><span class="lbl">Department</span>
-        <div class="chips" id="deptChips" data-chips="dept" role="group" aria-label="Filter by department"><button data-v="all" aria-pressed="true">Everyone</button></div></div>
-    </div>
-    <div class="people" id="people" aria-live="polite"></div>
-    <p class="rv" style="margin-top:22px;color:var(--muted);font-size:14px">Call 514 382-3232 and dial the extension to reach someone directly.</p>
   </div>
 </section>
 
