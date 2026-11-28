@@ -4,6 +4,7 @@
 Run from the repo root:  python3 build.py
 The generated *.html files at the root are what GitHub Pages serves; edit src/, not them.
 """
+import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -59,17 +60,25 @@ def part(name):
     return (SRC / "partials" / name).read_text()
 
 
+def versioned(path):
+    """Append a short content hash so browsers never pair a new page with a cached old CSS/JS file
+    (GitHub Pages lets browsers cache every file for 10 minutes)."""
+    digest = hashlib.sha1((ROOT / path).read_bytes()).hexdigest()[:8]
+    return f"{path}?v={digest}"
+
+
 def build():
     sprite, nav, footer, cta = part("sprite.html"), part("nav.html"), part("footer.html"), part("cta.html")
+    head = HEAD.replace('href="assets/site.css"', f'href="{versioned("assets/site.css")}"')
     for fname, key, title, desc, body, scripts in PAGES:
         if not (SRC / "pages" / body).exists():
             print("skip", fname, "(no src/pages/" + body + ")")
             continue
         page_nav = nav.replace(f'data-page="{key}"', f'data-page="{key}" aria-current="page"')
         content = (SRC / "pages" / body).read_text().replace("<!--#include cta-->", cta)
-        tags = "".join(f'<script src="{s}"></script>\n' for s in scripts)
-        html = (HEAD.format(title=title, desc=desc, key=key) + "\n" + sprite + "\n" + page_nav + "\n" + content
-                + "\n" + footer + "\n" + tags + '<script src="assets/site.js"></script>\n</body>\n</html>\n')
+        tags = "".join(f'<script src="{versioned(s)}"></script>\n' for s in scripts + ["assets/site.js"])
+        html = (head.format(title=title, desc=desc, key=key) + "\n" + sprite + "\n" + page_nav + "\n" + content
+                + "\n" + footer + "\n" + tags + '</body>\n</html>\n')
         (ROOT / fname).write_text(html)
         print("built", fname)
 

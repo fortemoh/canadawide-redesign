@@ -31,7 +31,7 @@ After editing anything in `src/`, rebuild the pages:
 python3 build.py
 ```
 
-Then commit the regenerated `*.html` files along with your changes.
+Then commit the regenerated `*.html` files along with your changes. The build stamps CSS/JS links with a content hash (`site.css?v=…`) so visitors never get a new page with a stale cached stylesheet.
 
 ## Content sources
 
@@ -41,7 +41,7 @@ The team directory lists office extensions only; mobile numbers are intentionall
 ## Hero video
 
 The hero plays the aerial video from the current canadawidefruits.com homepage, streamed from that site's video host.
-To host it here instead, add the file as `assets/hero.mp4`; the page will use it automatically.
+To host it here instead, add the file to `assets/` and point the `<source>` in `src/pages/home.html` at it, then rebuild.
 
 ## Run it locally
 
