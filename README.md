@@ -2,7 +2,7 @@
 
 A homepage concept for the Canadawide Fruits website redesign, inspired by the playful, colour-blocked style of
 greype-france.com and gen-v.com: chunky rounded headlines, tilted highlight labels, a video hero in a rounded frame,
-stacked colour cards, organic photo shapes and a scroll-driven photo reveal. Dark mode by default, with a light (cream) mode toggle.
+stacked colour cards, organic photo shapes and a scroll-driven photo reveal. Light (cream) mode by default, with a dark mode toggle.
 
 It's a design preview, not the production site.
 
