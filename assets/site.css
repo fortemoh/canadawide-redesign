@@ -92,6 +92,7 @@ p{margin:0;text-wrap:pretty}
 .hero h1 .hl{margin-top:.08em;text-shadow:none}
 .hero .sub{font-family:var(--serif);font-size:clamp(18px,1.6vw,22px);max-width:40ch;margin:26px auto 34px;color:rgba(255,247,227,.9)}
 .hero-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hero h1.hero-serif{font-family:var(--serif);text-transform:none;font-weight:400;letter-spacing:-.01em;font-size:clamp(30px,3.6vw,50px);line-height:1.12;max-width:16em}
 .hero h1 .h1-sub{display:block;margin:18px auto 0;max-width:36ch;font-family:var(--serif);text-transform:none;font-weight:400;font-size:clamp(17px,1.5vw,21px);line-height:1.4;letter-spacing:0;color:rgba(255,247,227,.92);text-shadow:none}
 .vid-toggle{position:absolute;left:24px;bottom:24px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,247,227,.16);backdrop-filter:blur(10px);color:var(--cream);cursor:pointer;display:grid;place-items:center}
 .vid-toggle svg{width:16px;height:16px}
