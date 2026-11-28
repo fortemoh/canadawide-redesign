@@ -711,3 +711,6 @@ h2{font-size:clamp(30px,3.6vw,50px)}
   .leader span{font-size:13px}
 }
 
+/* intro subline ("A world of produce, expertly handled") stays on one line */
+.intro h2 .alt{max-width:none;white-space:nowrap}
+
