@@ -728,3 +728,12 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 @media (max-width:1140px){.nav-links,.nav .lang{display:none}.burger{display:grid}}
 @media (max-width:760px){.nav .btn-red{display:none}}
 @media (max-width:600px){.fres-btn{display:none}.nav-pill > .logo{margin:0 8px}}
+
+/* Frescadel page: no red accents; Frescadel's own green and sunshine yellow instead */
+body[data-page="frescadel"]{--fres-green:#79bf43}
+body[data-page="frescadel"] .btn-red{background:var(--banana);color:var(--ink)}
+body[data-page="frescadel"] .btn-red .ar{background:var(--ink);color:var(--banana)}
+body[data-page="frescadel"] .btn .ar,
+body[data-page="frescadel"] .link i,
+body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(--ink)}
+
