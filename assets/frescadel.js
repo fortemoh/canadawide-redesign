@@ -41,11 +41,13 @@ const PACK_FORMATS = { net:'Net bag', bag:'Bag', handle:'Handle bag', clamshell:
   const state = { range:'all', format:'all' };
   const count = document.getElementById('packCount');
 
-  // format chips built from the data, so they always match what's in the catalogue
+  // optional pack-type chips, built from the data when the page includes the row
   const fchips = document.getElementById('formatChips');
-  const used = [...new Set(FRESCADEL_PACKS.map(p => p.format))];
-  fchips.insertAdjacentHTML('beforeend', Object.entries(PACK_FORMATS).filter(([k]) => used.includes(k))
-    .map(([k, v]) => `<button data-v="${k}" aria-pressed="false">${v}s</button>`).join(''));
+  if (fchips) {
+    const used = [...new Set(FRESCADEL_PACKS.map(p => p.format))];
+    fchips.insertAdjacentHTML('beforeend', Object.entries(PACK_FORMATS).filter(([k]) => used.includes(k))
+      .map(([k, v]) => `<button data-v="${k}" aria-pressed="false">${v}s</button>`).join(''));
+  }
 
   function render(){
     const list = FRESCADEL_PACKS.filter(p => (state.range === 'all' || p.range === state.range) && (state.format === 'all' || p.format === state.format));
@@ -58,6 +60,6 @@ const PACK_FORMATS = { net:'Net bag', bag:'Bag', handle:'Handle bag', clamshell:
       : `<div class="empty"><h3>No pack in this format yet</h3><p>Ask us: our packing line adapts quickly to custom formats.</p></div>`;
   }
   document.querySelector('[data-chips="range"]').addEventListener('chips', e => { state.range = e.detail; render(); });
-  fchips.addEventListener('chips', e => { state.format = e.detail; render(); });
+  fchips?.addEventListener('chips', e => { state.format = e.detail; render(); });
   render();
 })();
