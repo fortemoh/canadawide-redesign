@@ -131,7 +131,7 @@ p{margin:0;text-wrap:pretty}
 .reveal-chip b{font-family:var(--display);font-weight:800;font-size:30px;color:var(--red);line-height:1}
 
 /* ---------- MARQUEE ---------- */
-.marquee{overflow:hidden;background:var(--red);color:var(--cream);transform:rotate(-.6deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);position:relative;z-index:2}
+.marquee{overflow:hidden;background:var(--teal);color:var(--cream);transform:rotate(-.6deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);position:relative;z-index:2}
 .marquee-track{display:inline-flex;white-space:nowrap;animation:mq 30s linear infinite;padding:18px 0}
 .marquee span{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.2vw,30px);text-transform:uppercase;padding:0 26px;display:inline-flex;align-items:center;gap:52px}
 .marquee span::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--banana)}
