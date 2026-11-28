@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=f2a2703f">
+<link rel="stylesheet" href="assets/site.css?v=8e4e6ad2">
 </head>
 <body data-page="home">
 
@@ -114,39 +114,39 @@
   </div>
 </div>
 
-<!-- STACKED CARDS -->
-<section class="section" id="expertise">
-  <div class="wrap">
-    <div class="steps-head">
-      <h2 class="rv"><span>Every product counts.</span><span>Every step <span class="hl">too.</span></span></h2>
+<!-- EXPERTISE: same tab switcher as the ranges section, mirrored -->
+<section class="section" id="expertise" data-switch>
+  <div class="wrap cats-grid flip">
+    <div class="cat-media rv">
+      <div class="cat-panel on" style="background:var(--banana)"><div class="big">30+<small>countries</small></div><span class="tag">2,500 SKUs a day</span></div>
+      <div class="cat-panel" style="background:var(--red);color:var(--cream)"><div class="big">9<small>point inspection</small></div><span class="tag">Checked every 30 minutes</span></div>
+      <div class="cat-panel"><img class="full" src="assets/warehouse.jpg" alt="Pallets of produce in a Canadawide cold room" loading="lazy"><span class="tag">36 cold rooms</span></div>
+      <div class="cat-panel"><img class="full" src="assets/truck.jpg" alt="Canadawide refrigerated truck at the loading docks" loading="lazy"><span class="tag">Same-day in Greater Montréal</span></div>
     </div>
-    <div class="stack">
-      <article class="scard c-banana" style="--i:0;--rot:-1.5deg">
-        <div class="art"><div class="big">30+<small>countries</small></div></div>
-        <div><h3>Sourcing</h3><p>A global network of growers lets us offer the largest selection of fresh produce under one roof. If it isn't in stock, our buyers will find it.</p>
+    <div class="rv d1">
+      <span class="label">Every product counts. Every step too.</span>
+      <ul class="cat-list" role="tablist">
+        <li><button role="tab" aria-selected="true">Sourcing</button></li>
+        <li><button role="tab" aria-selected="false">Quality</button></li>
+        <li><button role="tab" aria-selected="false">Storage & ripening</button></li>
+        <li><button role="tab" aria-selected="false">Delivery</button></li>
+      </ul>
+      <div class="cat-desc">
+        <div data-pane><p>A global network of growers lets us offer the largest selection of fresh produce under one roof. If it isn't in stock, our buyers will find it.</p>
           <div class="facts"><span>Local & imported</span><span>Conventional & organic</span><span>2,500 SKUs a day</span></div></div>
-      </article>
-      <article class="scard c-red" style="--i:1;--rot:1.2deg">
-        <div class="art"><div class="big">9<small>point inspection</small></div></div>
-        <div><h3>Quality</h3><p>Every arrival gets a nine-point inspection on the dock. Temperature and humidity are checked every 30 minutes, around the clock.</p>
+        <div data-pane hidden><p>Every arrival gets a nine-point inspection on the dock. Temperature and humidity are checked every 30 minutes, around the clock.</p>
           <div class="facts"><span>CanadaGAP</span><span>CFIA</span><span>Ecocert organic</span></div></div>
-      </article>
-      <article class="scard c-lime" style="--i:2;--rot:-1deg">
-        <div class="art photo"><img src="assets/warehouse.jpg" alt="" loading="lazy"></div>
-        <div><h3>Storage & ripening</h3><p>Products are stored by affinity across 36 cold rooms held between –2° and +15°C, and our 22 ripening rooms bring bananas to your exact colour.</p>
+        <div data-pane hidden><p>Products are stored by affinity across 36 cold rooms held between –2° and +15°C, and our 22 ripening rooms bring bananas to your exact colour.</p>
           <div class="facts"><span>320,000 ft²</span><span>22 ripening rooms</span><span>Cross-docking</span></div></div>
-      </article>
-      <article class="scard c-sky" style="--i:3;--rot:1.4deg">
-        <div class="art photo"><img src="assets/truck.jpg" alt="" loading="lazy"></div>
-        <div><h3>Delivery</h3><p>Our refrigerated fleet never breaks the cold chain. Greater Montréal orders arrive the same day, often the same morning.</p>
+        <div data-pane hidden><p>Our refrigerated fleet never breaks the cold chain. Greater Montréal orders arrive the same day, often the same morning.</p>
           <div class="facts"><span>Quebec</span><span>Ontario</span><span>Maritimes</span><span>The West</span></div></div>
-      </article>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- CATEGORIES -->
-<section class="section cats" id="products">
+<section class="section cats" id="products" data-switch>
   <div class="wrap cats-grid">
     <div class="cat-media rv" id="catMedia">
       <div class="cat-panel on" style="background:var(--dragon)"><img class="cut" src="assets/blueberry.png" alt="Blueberries"><span class="tag">Year-round</span></div>
@@ -164,7 +164,13 @@
         <li><button role="tab" aria-selected="false">Bananas</button></li>
         <li><button role="tab" aria-selected="false">Packed fresh</button></li>
       </ul>
-      <div class="cat-desc" id="catDesc"><p>Berries, citrus, stone fruit and tropicals. A full fruit program all year, local in season and imported the rest of the time.</p></div>
+      <div class="cat-desc" id="catDesc">
+        <p data-pane>Berries, citrus, stone fruit and tropicals. A full fruit program all year, local in season and imported the rest of the time.</p>
+        <p data-pane hidden>Field and greenhouse vegetables, conventional and organic, picked for flavour and shelf life.</p>
+        <p data-pane hidden>Bitter melon, dragon fruit and other specialties. Browse them all in our Exotic Produce Guide.</p>
+        <p data-pane hidden>Twenty-two ripening rooms bring every load to the exact colour your stores ask for.</p>
+        <p data-pane hidden>Clamshells, bags and trays packed in-house under the Frescadel brand, or under yours.</p>
+      </div>
       <a class="link" href="products.html">Explore the exotic produce guide <i><svg><use href="#arr"/></svg></i></a>
     </div>
   </div>
@@ -293,6 +299,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=a136edc2"></script>
+<script src="assets/site.js?v=fc2c20aa"></script>
 </body>
 </html>

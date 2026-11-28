@@ -73,23 +73,21 @@
   }
   if (rev || floats.length) { addEventListener('scroll', () => requestAnimationFrame(onScroll), {passive:true}); onScroll(); }
 
-  /* homepage product categories: hover / click / auto-cycle */
-  const tabs = $$('#catList button');
-  if (tabs.length) {
-    const DESC = [
-      'Berries, citrus, stone fruit and tropicals. A full fruit program all year, local in season and imported the rest of the time.',
-      'Field and greenhouse vegetables, conventional and organic, picked for flavour and shelf life.',
-      'Bitter melon, dragon fruit and other specialties. Browse them all in our Exotic Produce Guide.',
-      'Twenty-two ripening rooms bring every load to the exact colour your stores ask for.',
-      'Clamshells, bags and trays packed in-house under the Frescadel brand, or under yours.'
-    ];
-    const panels = $$('.cat-panel'), desc = $('#catDesc p');
+  /* tab switchers (homepage expertise and ranges): hover / click / auto-cycle */
+  $$('[data-switch]').forEach(root => {
+    const tabs = $$('.cat-list button', root), panels = $$('.cat-panel', root), panes = $$('[data-pane]', root);
+    if (!tabs.length) return;
     let cur = 0, auto, touched = false;
-    const show = i => { cur = i; tabs.forEach((t, j) => t.setAttribute('aria-selected', j === i)); panels.forEach((p, j) => p.classList.toggle('on', j === i)); desc.textContent = DESC[i]; };
+    const show = i => {
+      cur = i;
+      tabs.forEach((t, j) => t.setAttribute('aria-selected', j === i));
+      panels.forEach((p, j) => p.classList.toggle('on', j === i));
+      panes.forEach((p, j) => { p.hidden = j !== i; });
+    };
     const pick = i => { touched = true; clearInterval(auto); show(i); };
     tabs.forEach((t, i) => ['mouseenter', 'click', 'focus'].forEach(ev => t.addEventListener(ev, () => pick(i))));
-    if (!reduce) new IntersectionObserver(([e]) => { clearInterval(auto); if (e.isIntersecting && !touched) auto = setInterval(() => show((cur + 1) % tabs.length), 3200); }, {threshold:.4}).observe($('#products'));
-  }
+    if (!reduce) new IntersectionObserver(([e]) => { clearInterval(auto); if (e.isIntersecting && !touched) auto = setInterval(() => show((cur + 1) % tabs.length), 3200); }, {threshold:.4}).observe(root);
+  });
 
   /* live sales room status (Montréal time) */
   const HOURS = {1:[3,12],2:[3,12],3:[3,12],4:[3,12],5:[3,12],6:[4,11],0:null};
