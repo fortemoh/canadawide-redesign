@@ -1,4 +1,5 @@
-/* Team directory (from canadawidefruits.com/contact). Office extensions only; mobile numbers are left out on purpose. */
+/* Team directory (from canadawidefruits.com/contact). Office extensions only; mobile numbers are left out on purpose.
+   Photos: assets/team/<email name>.webp, cropped from the headshots on the same page. */
 const DEPTS = {
   management: {label:'Management', c:'#ffc83d'},
   sales: {label:'Purchasing & sales', c:'#cde35a'},
@@ -62,13 +63,15 @@ const TEAM = [
   ['safety','Shirley Atoche','Food safety','shirley',391],
   ['hr','Stella Scalia','Human resources','stella',236],
   ['hr','Nancy Fradette','Human resources','nancy',287],
-].map(([dept, name, role, user, ext]) => ({dept, name, role, email:user + '@canadawidefruits.com', ext}));
+].map(([dept, name, role, user, ext]) => ({dept, name, role, user, email:user + '@canadawidefruits.com', ext}));
 
 (() => {
   const grid = document.getElementById('people');
   if (!grid) return;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const initials = n => n.replace(/,.*$/, '').split(/[\s-]+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+  // a role that only repeats the department name ("Sales and purchasing" / "Purchasing & sales") is not shown twice
+  const words = s => (s.toLowerCase().replace(/&/g, 'and').match(/[a-z]+/g) || []).sort().join(' ');
+  const repeatsDept = p => words(p.role) === words(DEPTS[p.dept].label);
   const chips = document.getElementById('deptChips');
   chips.insertAdjacentHTML('beforeend', Object.entries(DEPTS).map(([k, d]) =>
     `<button data-v="${k}" aria-pressed="false"><span class="dotc" style="background:${d.c}"></span>${d.label}</button>`).join(''));
@@ -80,8 +83,8 @@ const TEAM = [
     count.textContent = `${list.length} ${list.length === 1 ? 'person' : 'people'}`;
     grid.innerHTML = list.length ? list.map(p => `
       <article class="person">
-        <span class="avatar" style="--cm:${DEPTS[p.dept].c}">${initials(p.name)}</span>
-        <div class="who"><b>${esc(p.name)}</b><span class="role">${esc(p.role)}</span>
+        <span class="avatar ph" style="--cm:${DEPTS[p.dept].c}"><img src="assets/team/${p.user}.webp" alt="" loading="lazy" width="160" height="160"></span>
+        <div class="who"><b>${esc(p.name)}</b>${repeatsDept(p) ? '' : `<span class="role">${esc(p.role)}</span>`}
           <span class="tag-cm dept" style="--cm:${DEPTS[p.dept].c}">${DEPTS[p.dept].label}</span>
           <div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>
         </div>
