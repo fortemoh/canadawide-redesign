@@ -738,7 +738,7 @@ body[data-page="frescadel"] .link i,
 body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(--ink)}
 
 /* About: the company film under the header, with pause and sound buttons */
-.about-film{padding:clamp(28px,4vw,56px) 0 0}
+.leaders-film{margin-top:clamp(40px,5vw,64px)}
 .film{position:relative;aspect-ratio:2/1;border-radius:var(--r-lg);overflow:hidden;background:#000;box-shadow:0 30px 60px -36px rgba(0,0,0,.6)}
 .film video{display:block;width:100%;height:100%;object-fit:cover}
 .film .vid-toggle{left:20px;bottom:20px}
