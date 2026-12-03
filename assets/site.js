@@ -110,3 +110,34 @@
     g.dispatchEvent(new CustomEvent('chips', {detail: b.dataset.v}));
   }));
 })();
+
+/* About film: loads and plays muted when it scrolls into view, pauses when it leaves; pause and sound buttons */
+(() => {
+  const film = document.getElementById('aboutFilm');
+  if (!film) return;
+  const v = film.querySelector('video');
+  const toggle = film.querySelector('.vid-toggle'), sound = film.querySelector('.vid-sound');
+  let userPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const play = () => {
+    if (!v.getAttribute('src')) v.src = v.dataset.src;
+    v.play().then(() => { film.classList.remove('paused'); toggle.setAttribute('aria-label', 'Pause video'); })
+      .catch(() => { film.classList.add('paused'); toggle.setAttribute('aria-label', 'Play video'); });
+  };
+  if (userPaused) film.classList.add('paused');
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting) { if (!userPaused) play(); }
+    else if (!v.paused) v.pause();
+  }, {threshold:.35}).observe(film);
+  toggle.addEventListener('click', () => {
+    if (v.paused) { userPaused = false; play(); }
+    else { userPaused = true; v.pause(); film.classList.add('paused'); toggle.setAttribute('aria-label', 'Play video'); }
+  });
+  sound.addEventListener('click', () => {
+    v.muted = !v.muted;
+    film.classList.toggle('sound', !v.muted);
+    sound.setAttribute('aria-pressed', String(!v.muted));
+    sound.setAttribute('aria-label', v.muted ? 'Turn sound on' : 'Turn sound off');
+    if (v.paused) { userPaused = false; play(); }
+  });
+})();
+
