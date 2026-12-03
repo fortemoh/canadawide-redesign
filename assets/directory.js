@@ -13,6 +13,7 @@ const DEPTS = {
 };
 
 const TEAM = [
+  ['management','Ioannis (John) Pitsikoulis','Founder','john',null],
   ['management','George Pitsikoulis','President & CEO','george',640],
   ['management','Mike Pitsikoulis','Executive Vice President','mike',648],
   ['management','Nick Pitsikoulis','Executive Vice President','nick',639],
@@ -63,7 +64,7 @@ const TEAM = [
   ['safety','Shirley Atoche','Food safety','shirley',391],
   ['hr','Stella Scalia','Human resources','stella',236],
   ['hr','Nancy Fradette','Human resources','nancy',287],
-].map(([dept, name, role, user, ext]) => ({dept, name, role, user, email:user + '@canadawidefruits.com', ext}));
+].map(([dept, name, role, user, ext]) => ({dept, name, role, user, email: ext ? user + '@canadawidefruits.com' : null, ext}));
 
 (() => {
   const grid = document.getElementById('people');
@@ -86,7 +87,7 @@ const TEAM = [
         <span class="avatar ph" style="--cm:${DEPTS[p.dept].c}"><img src="assets/team/${p.user}.webp?v=480" alt="" loading="lazy" width="480" height="480"></span>
         <div class="who"><b>${esc(p.name)}</b>${repeatsDept(p) ? '' : `<span class="role">${esc(p.role)}</span>`}
           <span class="tag-cm dept" style="--cm:${DEPTS[p.dept].c}">${DEPTS[p.dept].label}</span>
-          <div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>
+          ${p.ext ? `<div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>` : ''}
         </div>
       </article>`).join('')
       : `<div class="empty"><h3>No one by that name</h3><p>Try another search, or call our main line at 514 382-3232.</p></div>`;
