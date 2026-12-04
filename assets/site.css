@@ -754,11 +754,13 @@ body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(
 .newsbox .social{margin-top:0}
 @media (max-width:900px){.foot-logo{min-height:0;padding-bottom:0}.foot-logo img{width:180px}}
 
-/* home: Our partners (logos shown in their own colours on white tiles) */
+/* home: Our partners (transparent logos shown in white, straight on the dark background) */
 .partners-title{text-align:center;font-size:clamp(22px,2.4vw,30px);margin-bottom:28px}
-.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.partner{position:relative;background:#fff;border-radius:var(--r-md);aspect-ratio:2/1}
-.partner img{position:absolute;inset:16% 10%;width:80%;height:68%;object-fit:contain}
-@media (max-width:900px){.partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.partner-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.partner{position:relative;flex:0 0 calc((100% - 56px) / 5);aspect-ratio:2/1}
+.partner img{position:absolute;inset:16% 10%;width:80%;height:68%;object-fit:contain;filter:brightness(0) invert(1);opacity:.85;transition:opacity .25s}
+.partner:hover img{opacity:1}
+@media (max-width:900px){.partner{flex-basis:calc((100% - 28px) / 3)}}
+@media (max-width:600px){.partner{flex-basis:calc((100% - 14px) / 2)}}
 
 
