@@ -780,3 +780,4 @@ body[data-page="contact"] footer{background:var(--bg-2)}
 .dept-title .n{font-family:var(--ui);font-size:13px;font-weight:700;letter-spacing:0;color:var(--muted);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);padding:3px 10px;border-radius:999px}
 .people-groups .people{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
 @media (max-width:600px){.people-groups .people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.searchbar .count{display:none}}
