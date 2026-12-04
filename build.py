@@ -27,9 +27,12 @@ PAGES = [
     ("about.html", "about", "About us — Canadawide, family-owned since 1983",
      "The Pitsikoulis family founded Canadawide in 1983. Our story, mission, values and the causes we support.",
      "about.html", []),
-    ("contact.html", "contact", "Contact & team — Canadawide",
-     "Head office, sales room and warehouse hours, a contact form, and our full team directory.",
-     "contact.html", ["assets/directory.js"]),
+    ("team.html", "team", "Our team — Canadawide",
+     "Find the right person at Canadawide: sales, purchasing, logistics, accounting and operations, with direct phone extensions.",
+     "team.html", ["assets/directory.js"]),
+    ("contact.html", "contact", "Contact us — Canadawide",
+     "Head office, sales room and warehouse hours, and a contact form.",
+     "contact.html", []),
 ]
 
 HEAD = """<!doctype html>
