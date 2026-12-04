@@ -627,7 +627,6 @@ h2{font-size:clamp(30px,3.6vw,50px)}
 .fr-copy .lede{margin:22px 0 0}
 .fr-copy .ctas{justify-content:flex-start}
 .fr-sunwrap{display:grid;place-items:center;position:relative}
-.fr-sunwrap::before{content:"";position:absolute;width:min(520px,110%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(255,255,255,.55) 38%,rgba(255,255,255,0) 68%)}
 /* sun badge in two layers: the rays turn, the words stay put */
 .fr-sun-big{--sun-ray:#ffb01f;position:relative;width:min(420px,86%);aspect-ratio:1;filter:drop-shadow(0 18px 28px rgba(150,90,0,.25))}
 .fr-sun-big .rays{position:absolute;inset:0;background:var(--sun-ray);-webkit-mask:url("frescadel/products/sun-rays.webp") center/contain no-repeat;mask:url("frescadel/products/sun-rays.webp") center/contain no-repeat;animation:spin 40s linear infinite}
