@@ -770,3 +770,6 @@ body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(
 body[data-page="frescadel"]{--muted:rgba(255,247,227,.9)}
 body[data-page="frescadel"] .statement p{color:rgba(255,247,227,.92)}
 
+/* Contact page has no closing banner, so the footer frame matches the section above instead of the banner's green */
+body[data-page="contact"] footer{background:var(--bg-2)}
+
