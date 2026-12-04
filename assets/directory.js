@@ -13,7 +13,6 @@ const DEPTS = {
 };
 
 const TEAM = [
-  ['management','Ioannis (John) Pitsikoulis','Founder','john',null],
   ['management','George Pitsikoulis','President & CEO','george',640],
   ['management','Mike Pitsikoulis','Executive Vice President','mike',648],
   ['management','Nick Pitsikoulis','Executive Vice President','nick',639],
@@ -70,9 +69,6 @@ const TEAM = [
   const grid = document.getElementById('people');
   if (!grid) return;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const chips = document.getElementById('deptChips');
-  chips.insertAdjacentHTML('beforeend', Object.entries(DEPTS).map(([k, d]) =>
-    `<button data-v="${k}" aria-pressed="false"><span class="dotc" style="background:${d.c}"></span>${d.label}</button>`).join(''));
   const state = {dept:'all', q:''};
   const count = document.getElementById('peopleCount');
   // one card: photo, name and contact buttons (no position title; the department is the group heading)
@@ -87,7 +83,7 @@ const TEAM = [
     const q = state.q.trim().toLowerCase();
     const list = TEAM.filter(p => (state.dept === 'all' || p.dept === state.dept) && (!q || (p.name + ' ' + p.role + ' ' + DEPTS[p.dept].label).toLowerCase().includes(q)));
     count.textContent = `${list.length} ${list.length === 1 ? 'person' : 'people'}`;
-    // one block per department, in the order of the filter chips
+    // one block per department, in the order of DEPTS
     grid.innerHTML = list.length ? Object.entries(DEPTS).map(([k, d]) => {
       const people = list.filter(p => p.dept === k);
       if (!people.length) return '';
@@ -99,7 +95,6 @@ const TEAM = [
     }).join('')
       : `<div class="empty"><h3>No one by that name</h3><p>Try another search, or call our main line at 514 382-3232.</p></div>`;
   }
-  chips.addEventListener('chips', e => { state.dept = e.detail; render(); });
   document.getElementById('peopleSearch').addEventListener('input', e => { state.q = e.target.value; render(); });
   render();
 })();
