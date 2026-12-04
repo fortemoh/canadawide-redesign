@@ -749,8 +749,8 @@ body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(
 @media (max-width:600px){.film .vid-toggle{left:12px;bottom:12px}.vid-sound{left:62px;bottom:12px}}
 
 /* footer: company logo instead of the warehouse photo; social links without the newsletter form */
-.foot-logo{display:grid;place-items:center;background:var(--surface);padding:32px}
-.foot-logo img{position:static;width:min(78%,260px);height:auto;object-fit:contain}
+.foot-logo{display:block;background:none;border-radius:0;min-height:0;overflow:visible;align-self:start;padding:clamp(10px,2vw,28px) clamp(4px,1.5vw,20px)}
+.foot-logo img{position:static;display:block;width:min(100%,220px);height:auto;object-fit:contain}
 .newsbox .social{margin-top:0}
-@media (max-width:900px){.foot-logo{min-height:170px}}
+@media (max-width:900px){.foot-logo{min-height:0;padding-bottom:0}.foot-logo img{width:180px}}
 
