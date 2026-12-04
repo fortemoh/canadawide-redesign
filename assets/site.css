@@ -767,8 +767,4 @@ body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(
 @media (max-width:900px){.partner-row{grid-template-columns:repeat(3,minmax(0,1fr))}.partner:nth-child(3n+1){border-left:0}.partner:nth-child(n+4){border-top:1px solid var(--line)}}
 @media (max-width:600px){.partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}.partner{border-left:0!important;border-top:0!important}.partner:nth-child(even){border-left:1px solid var(--line)!important}.partner:nth-child(n+3){border-top:1px solid var(--line)!important}.partner:last-child{grid-column:1/-1}.partners-head{flex-direction:column}}
 
-/* Frescadel page: more contrast. Brighter body text on the dark sections, and pale "sunshine" bands with dark text */
-body[data-page="frescadel"]{--muted:rgba(255,247,227,.86)}
-.fr-light{background:#fff0bf;color:#10291f;--text:#10291f;--head:#10291f;--muted:#3f5a4d;--line:rgba(16,41,31,.14);--faint:rgba(16,41,31,.16)}
-.fr-light .statement{background:var(--ink)}
 
