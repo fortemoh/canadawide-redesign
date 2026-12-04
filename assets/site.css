@@ -748,3 +748,9 @@ body[data-page="frescadel"] .news button{background:var(--fres-green);color:var(
 .film.sound .vid-sound .on{display:block}
 @media (max-width:600px){.film .vid-toggle{left:12px;bottom:12px}.vid-sound{left:62px;bottom:12px}}
 
+/* footer: company logo instead of the warehouse photo; social links without the newsletter form */
+.foot-logo{display:grid;place-items:center;background:var(--surface);padding:32px}
+.foot-logo img{position:static;width:min(78%,260px);height:auto;object-fit:contain}
+.newsbox .social{margin-top:0}
+@media (max-width:900px){.foot-logo{min-height:170px}}
+
