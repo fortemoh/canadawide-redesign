@@ -78,7 +78,7 @@ def build():
             continue
         page_nav = nav.replace(f'data-page="{key}"', f'data-page="{key}" aria-current="page"')
         # on the contact page itself, the closing banner's "Contact us" jumps to the form on the same page
-        page_cta = cta.replace('href="contact.html">Contact us', 'href="#account">Contact us') if key == "contact" else cta
+        page_cta = cta.replace('href="contact.html">Contact us', 'href="#account">Send a message') if key == "contact" else cta
         content = (SRC / "pages" / body).read_text().replace("<!--#include cta-->", page_cta)
         tags = "".join(f'<script src="{versioned(s)}"></script>\n' for s in scripts + ["assets/site.js"])
         html = (head.format(title=title, desc=desc, key=key) + "\n" + sprite + "\n" + page_nav + "\n" + content
