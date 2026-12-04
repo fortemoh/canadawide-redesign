@@ -70,26 +70,33 @@ const TEAM = [
   const grid = document.getElementById('people');
   if (!grid) return;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  // a role that only repeats the department name ("Sales and purchasing" / "Purchasing & sales") is not shown twice
-  const words = s => (s.toLowerCase().replace(/&/g, 'and').match(/[a-z]+/g) || []).sort().join(' ');
-  const repeatsDept = p => words(p.role) === words(DEPTS[p.dept].label);
   const chips = document.getElementById('deptChips');
   chips.insertAdjacentHTML('beforeend', Object.entries(DEPTS).map(([k, d]) =>
     `<button data-v="${k}" aria-pressed="false"><span class="dotc" style="background:${d.c}"></span>${d.label}</button>`).join(''));
   const state = {dept:'all', q:''};
   const count = document.getElementById('peopleCount');
+  // one card: photo, name and contact buttons (no position title; the department is the group heading)
+  const card = p => `
+      <article class="person">
+        <span class="avatar ph" style="--cm:${DEPTS[p.dept].c}"><img src="assets/team/${p.user}.webp?v=480" alt="" loading="lazy" width="480" height="480"></span>
+        <div class="who"><b>${esc(p.name)}</b>
+          ${p.ext ? `<div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>` : ''}
+        </div>
+      </article>`;
   function render(){
     const q = state.q.trim().toLowerCase();
     const list = TEAM.filter(p => (state.dept === 'all' || p.dept === state.dept) && (!q || (p.name + ' ' + p.role + ' ' + DEPTS[p.dept].label).toLowerCase().includes(q)));
     count.textContent = `${list.length} ${list.length === 1 ? 'person' : 'people'}`;
-    grid.innerHTML = list.length ? list.map(p => `
-      <article class="person">
-        <span class="avatar ph" style="--cm:${DEPTS[p.dept].c}"><img src="assets/team/${p.user}.webp?v=480" alt="" loading="lazy" width="480" height="480"></span>
-        <div class="who"><b>${esc(p.name)}</b>${repeatsDept(p) ? '' : `<span class="role">${esc(p.role)}</span>`}
-          <span class="tag-cm dept" style="--cm:${DEPTS[p.dept].c}">${DEPTS[p.dept].label}</span>
-          ${p.ext ? `<div class="links"><a href="mailto:${p.email}" title="${p.email}"><svg><use href="#mail"/></svg>Email</a><a href="tel:+15143823232,${p.ext}"><svg><use href="#phone"/></svg>Ext. ${p.ext}</a></div>` : ''}
-        </div>
-      </article>`).join('')
+    // one block per department, in the order of the filter chips
+    grid.innerHTML = list.length ? Object.entries(DEPTS).map(([k, d]) => {
+      const people = list.filter(p => p.dept === k);
+      if (!people.length) return '';
+      return `
+    <section class="dept-group" aria-label="${esc(d.label)}">
+      <h3 class="dept-title"><span class="dotc" style="background:${d.c}"></span>${esc(d.label)}<span class="n">${people.length}</span></h3>
+      <div class="people">${people.map(card).join('')}</div>
+    </section>`;
+    }).join('')
       : `<div class="empty"><h3>No one by that name</h3><p>Try another search, or call our main line at 514 382-3232.</p></div>`;
   }
   chips.addEventListener('chips', e => { state.dept = e.detail; render(); });
