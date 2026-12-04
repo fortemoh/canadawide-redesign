@@ -48,7 +48,7 @@ HEAD = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="assets/c-mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/c-mark.svg?v=official" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body data-page="{key}">
