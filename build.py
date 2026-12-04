@@ -28,7 +28,7 @@ PAGES = [
      "The Pitsikoulis family founded Canadawide in 1983. Our story, mission, values and the causes we support.",
      "about.html", []),
     ("contact.html", "contact", "Contact & team — Canadawide",
-     "Head office, sales room and warehouse hours, a form to open an account, and our full team directory.",
+     "Head office, sales room and warehouse hours, a contact form, and our full team directory.",
      "contact.html", ["assets/directory.js"]),
 ]
 
